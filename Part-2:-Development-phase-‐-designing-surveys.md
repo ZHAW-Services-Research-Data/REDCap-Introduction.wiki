@@ -481,5 +481,12 @@ Clicking this button will open a pop-up window where we can specify the type of 
 * Additionally, one can select the option “Enable auto-complete for this drop-down”. This option allows users to type one of the answers, and the fitting answer will be suggested. This can become very useful, when there are many options to choose from. 
 
 ### 2.5.2.6: Multiple Choice - Radio buttons (single answer)
-Radio button fields can be created the exact same way as the drop-down list ([2.5.2.5: Multiple choice - Drop-down list (single answer)](https://confluence.zhaw.ch/pages/viewpage.action?pageId=119419023)).
+Radio button fields can be created the exact same way as the drop-down list ([2.5.2.5: Multiple choice - Drop-down list (single answer)](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2525-multiple-choice---drop-down-list-single-answer)).
 The only difference being, that here results will be displayed as a series of answers, one of which can be selected:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_064.png]]
+
+### 2.5.2.7: Checkboxes (multiple asnwers)
+* Whereas the drop-down lists ([2.5.2.5: Multiple choice - Drop-down list (single answer)](https://confluence.zhaw.ch/pages/viewpage.action?pageId=119419023)) and radio buttons ([2.5.2.6: Multiple choice - Radio buttons (single answer)](https://confluence.zhaw.ch/pages/viewpage.action?pageId=119419036)) work well when the participants need to give a single answer, on some questions, we may expect more than a single answer.
+* In this case, the “Checkboxes” field, allows us to store more than a single answer for a question. 
+* In this format, you can enter a question and answers in much the same way as you did for the other multiple choice fields. However, contrary to the other field types, the answers will be diplayed in a list with checkboxes, where participants can select one or more of the answers. For example:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_065.png]]
