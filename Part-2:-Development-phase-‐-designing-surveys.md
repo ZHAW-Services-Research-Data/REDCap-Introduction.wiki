@@ -190,3 +190,188 @@ When using this option, a project will be created with no surveys/instruments pr
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_025.png]]
 
 * After creating and assigning project users to Data access groups, we can add the users to any of the DAGs, and on the Record Status Dashboard, we can assign records to one of the DAGs, so only the appropriate people can see those records.
+
+#2.5: Designing the survey instruments and field types
+* After you’ve set the main settings of the project, you can start developing the survey instruments.
+* Please draft your questions and answer options before you start designing the survey instruments and review them with the project team.
+* In this section, we’ll walk through the process of developing several survey instruments, the different types of variables and fields we can include in our survey instruments, and some other more specific functions including calculated fields, branching logic, field embedding, and piping.
+* To start creating the survey instrument, return to the "Project Setup" tab, and look at the section “Design your data collection instruments and enable your survey”:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_026.png]]
+
+* Here, you can go to the “Online designer”, which allows you to create and change the survey instruments.
+* You can also go to the “Data dictionary”, which allows you to download a csv file containing structured information on the survey instruments that you’ve created so far:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_027.png]]
+
+* Alternatively, if we have a csv file containing the data dictionary of a previous project, that we want to use as template for (a) survey instrument(s), we can upload this here as well.
+* Note that if such an approach is chosen, it is very important to ensure that the correct delimiter is chosen for the csv file, and that the correct date format is chosen, to ensure that survey instruments are read correctly and useable.
+
+* Finally, you can also visit the “REDCap instrument library” (see image below), a shared repository hosted by Vanderbilt university, containing a diverse range of different data dictionary templates, that can be used as a basis for new survey instruments/projects:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_028.png]]
+
+
+* Next, we'll explain 1) the basic operations for working with fields and survey instruments, 2) all field types, and 3) discuss other special functionality while designing surveys:
+
+## 2.5.1: Basic operations with fields and survey instruments
+* Here we explain how you can create and edit fields and survey instruments. 
+* This includes: 
+    * Creating and deleting fields
+    * Changing the order of fields
+    * Embedding fields in other fields
+    * Enabling survey instruments as surveys
+    * Creating or deleting new survey intrstruments
+
+### 2.5.1.1: Creating fields
+* To create a new field, one can simply press the "Add field" button on the Survey instrument. To do so, navigate first to the online designer, by clicking the "Designer" link:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_029.png]]
+
+* This will take you to a list of the survey instruments. Note that all REDCap projects come with a first survey instrument (Form 1) by default, containing a single identifier field (record_id). For more information, see [2.5.2.1: General field information, and Record ID]()
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_030.png]]
+
+* To edit a survey instrument, click its name, and this will take you to a list of all the fields in that survey instrument.
+* For example, in the "Dates" survey instrument, we currently have three fields:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_031.png]]
+
+To add a new field, click the "Add field" button. Note that the position of the field will depend on what button you click: for example if we click the button between the "birthdate" and "visitdate" field, a new field will be created in between the two.
+Clicking this button will open a pop-up window where we can specify the type of field, as well as its characteristics. See [2.5.2.1: General field information, and Record ID](). Each field needs to receive a unique variable name, for it to be stored and used in the project.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_032.png]]
+
+### 2.5.1.2: Deleting fields
+* To delete a field, one can click on the red cross next to the field description:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_033.png]]
+
+* Doing so will open a prompt to verify:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_034.png]]
+
+* And after confirming, the field will no longer be present in the survey instrument:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_035.png]]
+
+### 2.5.1.3: Changing the order of existing fields
+* The order of fields can be changed in two ways:
+    * Either one can click on a field, and simply drag it up or down, towards the wanted position in the survey instrument.
+    * Alteratively, one can click on the "move" button next to the field description (symbol that looks like a page with crossed arrows on the corner), and select the location in the survey instrument where the field needs to be.
+
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_036.png]]
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_037.png]]
+
+### 2.5.1.4: Copying a field
+* To make a copy of a field (including field type, field label, branching logic, etc), one can use the copy button (two sheets of paper, third button):
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_038.png]]
+
+* This may be particularly handy, when for example several fields that are very similar need to be included, or fields that have similar branching logic.
+* Copying a field will create a second instance of the field (including field type, field label, possible answers, etc.), but under a new name:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_039.png]]
+
+### 2.5.1.5:
+* One can create any number of survey instruments for a REDCap project.
+* Typically, one will want to create a single survey instrument per set of questions that participants need to answer.
+    * For example, if we do a medical study, we may want to create a first survey instrument, where we ask the participants to provide their general information.
+    * Then we may want to create a second instrument, that participants need to fill out whenever they visit their doctor.
+    * Finally, we may wish to create a third instrument, with questions that the doctor needs to fill out after the patient visits them.
+* To create a new survey instrument, navigate back to the list of instruments, and from there click on the "+ Create" button:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_040.png]]
+
+* Then, you can select where in the order of instruments you want to create the new survey instrument:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_041.png]]
+
+* And give the new instrument a name:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_042.png]]
+
+* This will then initiate a new survey instrument, devoid of any fields:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_043.png]]
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_044.png]]
+
+### 2.5.1.6: Deleting, renaming, copying, or downloading survey instruments
+* To delete survey instruments, simply navigate to the list of survey instruments. From there, click on the "Choose action" button, and select "Delete":
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_045.png]]
+
+* After verifying, the survey instrument will now be deleted:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_046.png]]
+
+* Using the same action button, we can also copy the survey instrument (i.e. create a copy of the instrument and all its fields, under a new name), rename it, or download a zip file, containing a csv file with the structure of the instrument (i.e. field names and types of the instrument).
+* This zip file can later be used to recreate the survey instruments in different projects, using the "Upload" function.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_047.png]]
+
+### 2.5.1.7: Enabling a survey instrument as a survey
+* Before we can gather data, and send it out to participants, we need to enable our survey instruments as surveys.
+* To do so, we can simply click the “Enable” button under “Enabled as survey” in the instrument list of the online designer.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_048.png]]
+
+* Until we do so, it will be impossible to send the form to participants, and data can only be entered by project users within REDCap.
+* After we click on the “Enable” button, the survey setting page opens, where we can adjust the settings for this particular instrument form.
+* Let’s walk through all of the settings:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_049.png]]
+
+1. **Survey status:** here, we can switch our status to “survey active”. This will make sure that the survey is available online for participants to fill out
+1. **Survey title:** at this point we can still change the name of the survey, but as we already changed it in a previous step, there is no need to do so again.
+1. **Survey instructions:** In this section, we can write a set of instructions that participants will see when they fill out the survey.
+
+* Next, we can change some formatting aspects, adjusting how our participants will see the survey:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_050.png]]
+
+1. **Width of the survey page:** In this setting we can adjust how much of the screen width will be taken up by the survey. Unless there is a specific need to change this (e.g. it is known that the survey will be filled out on a specific device, and one wants to adjust the width based on that screensize), we can leave this on default.
+1. **Logo:** We can add a logo to our survey page, if we wish so. a standard option for now.
+1. **Size of the survey text:** We can adjust text size, which may be useful. For example, if the survey will be done on a handheld tablet device, it may be useful to increase the text size, to facilitate readability. 
+1. **Font of survey text:** Here we can change the font as we wish. 
+1. **Survey theme:** In this final cosmetic setting, we can change the color pallet of the survey.
+
+* Note that below these settings, you can see an example of the survey, that updates with your changes.
+* After this cosmetic changes to the survey instrument, we can make further customizations to the survey and its ease of access. Usually, you can leave most of these settings to the default and they’re only used in specific occasions, but we’ll discuss them all anyway, in case you ever need any of them:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_051.png]]
+
+1. **Question numbering:** Here, we can switch between auto numbered questions, and manually numbered questions. Unless a specific numbering is needed, it is usually recommended to leave the questions auto numbered. This setting can’t be changed if one uses branching logic in the survey
+1. **Pagination:** We can set whether the whole survey is shown on a single page, or divided over multiple pages, each containing one section (we’ll show you in a bit, how to make sections). Especially if the survey is very long, it may be beneficial to use multiple pages (see also [2.5.2.14: Begin new section](https://confluence.zhaw.ch/display/REDCAP/2.5.2.14%3A+Begin+new+section)). 
+1. **Allow participants to download a pdf of answers:** With this option enabled, participants can download a copy of their answers after filling out the survey. This can be useful, if for example participants may need to reference certain data in future surveys. Let’s leave this disabled for now.
+1. **Save a PDF of completed survey response to a File Upload field:** This setting can be used to also store a pdf of the answers within REDCap. Unless there is a specific need to do so, we recommend disabling this option, as this may increase the needed storage space quite a lot.
+1. **Survey-specific email field:** This option can be used if certain survey instruments need to be sent to one person, and other survey instruments to another. For example, imagine you’re doing a medical study, and need to gather information from both the doctor and from the patient. In this case, we can have a field containing patient email addresses, and a field containing doctor email addresses. Note that this means that email addresses are stored within the dataset, and therefore the data will NOT be fully anonymous. This is therefore not recommended, unless you have a specific need for this approach. We will show you later how you can invite participants, without storing the email addresses directly in the dataset. 
+1. **For 'Required' fields, display the red 'must provide value' text on the survey page:** Here, we can change whether the survey will indicate the failure to fill out a required field by a red warning text, or only a red asterisk. 
+1. **Display the font resize options at the top of the survey page:** This option allows participants to change the font size if enabled. 
+1. **Allow survey respondents to view aggregate survey results after completing the survey:** With this option, we can allow participants to see a summary of all results filled out by other participants. Unless there is a specific reason to demonstrate the findings to the participants, we can leave this option disabled.
+1. **Text-To-Speech functionality:** Allows information to be read out loud on the webpage, to facilitate ease of access. Generally, unless we expect a participant pool that has a high representation of people who may struggle with written text, this option will be disabled. Note that this option is only available in certain languages, but English and most Swiss languages are included (German, French, and Italian).
+1. **Show or hide the submit buttons:** This allows to hide the buttons to submit or switch pages on the survey. This setting should only be enabled, if you want to demonstrate the survey (e.g. for training purposes), but want to prevent data being submitted.
+1. **Customize the text on the submit buttons:** Here, one can adjust the text on the survey buttons (submit, previous, next).
+
+* Next, we can adjust some of the survey access options, in case we want to limit the accessibility of the survey in certain ways:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_052.png]]
+
+
+1. **Response limit (optional):** With this option, we can limit the total number of survey participations that can be entered. We have the option to choose here whether we want to include only complete survey participations (i.e. where all needed information is added), or also incomplete ones. If we leave this option black, the number of participations is unlimited
+1. **Time limit for Survey Completion (optional):** With this option, we can limit the time that is available to participants to complete the survey, after they have received the invitation to participate. Unless specified, there is no time limit. This time limit starts for each invited participant separately
+1. **Survey expiration (optional):** With this option, we can provide an overall expiration time for our survey, after which the survey will go offline, and participants can no longer enter new data. Contrary to the previous option, this applies to all participants equally, independent of when they were invited to participate.
+1. **Allow 'Save & Return Later' option for respondents:** With this option, we can give participants the opportunity to return and complete the survey later. This may be important to enable, to ensure (especially for longer surveys), that data is complete. Otherwise, participants will have no option to complete their survey, if for some they reason did not complete it at the first time. In this setting, we can also mark whether participants may, at a later time, still edit their answers.
+
+
+* Finally, we can adjust some settings related to the termination of the survey. These settings affect what will happen after participants complete a survey, and the auto-termination of the survey (i.e. early termination, if specific conditions are met):
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_053.png]]
+
+1. **Auto continue to next survey:** With this setting, we can enable that participants are brought to a screen where they can fill out the next survey immediately after they have completed the first survey. This can be useful when several survey instruments need to be filled out immediately, and there is no specific condition (i.e. time passed since the first instrument was completed) that needs to be fulfilled, before the next survey instrument should be filled out.
+1.** Redirect to URL:** Alternatively, we can provide a URL to which the survey participants are led after completing the survey instrument. This can, for example, be useful, when we want to provide more information about the project to the participants, but only after they complete the survey.
+1. **Survey completion text:** Default, the participants will see a short text when the fill out an instrument. You can provide any information you wish in this form.
+1. **Prevent survey responses from being saved if the survey ends via Stop Action:** If this option is enabled, survey responses from participants that triggered the early termination, will not be saved. By default, all responses, including these that triggered early termination, will be saved. Generally, unless specifically wanted for some reason, we would suggest to leave the default setting: it is better to keep all entered data, and perhaps remove them during the clean-up phase, rather than not saving them, and perhaps later realizing you may still have had use for the data!
+1. **Alternate Survey Completion Text (optional):** This option allows to enter an alternative text for the survey completion text, if the participant triggered the early termination.
+1.** E-consent framework:** This setting allows one to enable the e-consent framework. If enabled, participants will be asked to provide their electronic consent, that all information provided is correct. A pdf with the consent will then be saved for each participant. A survey is not complete, unless a participant has provided this electronic consent.
+1. **PDF auto-archiver:** If enabled, this setting will auto-archive the participants responses as pdfs, in a project-specific repository. From this repository, all responses can then be downloaded together.
+1. **Send confirmation email:** With this setting, we can enable a confirmation email to be sent to the participants, upon completion of the project. This setting may be enabled, if we wish to provide participants with extra information when they complete the survey.
+
+* After completing all those settings, click save, and your survey should now be enabled. Note that now, a green shield with a checkmark is displayed under “Enabled as survey”, indicating that the survey is indeed enabled (Figure 81). If we at some point would need to change the survey settings, or take this survey instrument offline again, we can simply click this green shield, or the button saying, “Survey settings”.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_054.png]]
+
+##2.5.1.8: Making a medical questionnaire (2) - basic field and instrument operations
+* In this exercise, you'll familiarize yourself with the basic operations that can be done with survey instruments and fields.
+* To start the exercise, you can either 1) adapt exercise 02, 2) Make a copy of exercise 02 and adapt this copy (in case you want to keep a copy of each exercise, or 3) find the model solution of exercise 2 ([2.3.1: Exercise 02: Making a new project](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#231-exercise-02-making-a-new-project)), load this xml file into REDCap, and adapt the model solution.
+* To solve the exercise, perform the following operations:
+    * Navigate to the online designer
+        * Here, use the rename action to rename "Form 1" to "Patient information".
+        * Create a new survey instrument, and name it "Doctor visit form".
+    * Navigate to the "Patient information" form
+        * Rename the "record_id" field to "patient_id", and rename the field label from "Record ID" to "Patient ID".
+        * Create a new (short text) field called "patient_name", and write as field label "Patient last name".
+        * Create a new (short text) field called "patient_first_name" and write as field label "Patient first name".
+        * Rename the "patient_name" field to "patient_last_name".
+        * Change the order of the fields so that "patient_first_name" appears before "patient_last_name".
+    * Navigate to the "Doctor visit form".
+        * Add a (short text) field called "visit_date" and add "Date of doctors visit" in the field label
+
+**Solution**
+* Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_03/Solution%20to%20exercise%2003.docx" download="Solution to exercise 03.docx">Download here</a>
+
+* Solution XML Template (compressed; unzip after download to use): <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_03/Solution%20to%20exercise%2003.zip" download="Solution to exercise 03.zip">Download here</a>
