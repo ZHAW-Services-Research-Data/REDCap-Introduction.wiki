@@ -136,4 +136,4 @@ When using this option, a project will be created with no surveys/instruments pr
 **Solution**
 * Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_02/Solution%20to%20exercise%2002.docx" download="Solution to exercise 02.docx">Download here</a>
 
-* Solution XML Template: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_02/Solution%20to%20exercise%2002.xml" download="Solution to exercise 02.xml">Download here</a>
+* Solution XML Template (compressed; unzip after download to use): <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_02/Solution%20to%20exercise%2002.zip" download="Solution to exercise 02.zip">Download here</a>
