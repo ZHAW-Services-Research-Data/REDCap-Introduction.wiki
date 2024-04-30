@@ -33,4 +33,5 @@ When using this option, a project will be created with no surveys/instruments pr
     * Applications
     * External modules
     * Help and information
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_004.png]]
