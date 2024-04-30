@@ -613,7 +613,7 @@ The only difference being, that here results will be displayed as a series of an
 
 ### 2.5.2.17: Exercise 05: Making a medical questionnaire (4) - Adding additional field types
 * Now that you've learned about the different field types, let's expand the medical questionnaire with some new fields. In this exercise, you'll adapt the medical questionnaire by expanding the doctors visit form, and creating a new form, called "Health assessment form".
-* To start the exercise, you can either 1) adapt exercise 04, 2) Make a copy of exercise 04 and adapt this copy (in case you want to keep a copy of each exercise, or 3) find the model solution of exercise 4 ([2.5.2.2.1: Exercise 04](https://confluence.zhaw.ch/display/REDCAP/2.5.2.2.1%3A+Exercise+04%3A+Making+a+medical+questionnaire+%282%29+-+field+validation)), load this xml file into REDCap, and adapt the model solution.
+* To start the exercise, you can either 1) adapt exercise 04, 2) Make a copy of exercise 04 and adapt this copy (in case you want to keep a copy of each exercise, or 3) find the model solution of exercise 4 ([2.5.2.2.1: Exercise 04](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#25221-exercise-04-making-a-medical-questionnaire-2-field-validation)), load this xml file into REDCap, and adapt the model solution.
 * To solve the exercise, adapt the project with the following steps:
     * Navigate to the "Doctor visit form".
         * First we want to record the description of the symptoms by the patient. To record such unstructured text, we can create a new "Notes box" field. Give the field the name "visit_description_symptoms", and under the field label, write "In the patient's own words, what are the experienced symptoms?".
@@ -626,3 +626,8 @@ The only difference being, that here results will be displayed as a series of an
         * First create a new slider field, to inquire how the patient is feeling overall. Name the field "health_overall", and under the field label, write "Evaluate how healthy you are feeling, with 10 indicating best possible health, and 0 indicating worst possible health.". Limit the slider in values from 1 to 10, and add "Worst possible health" and Best possible health" to the left and right label respectively.
         * Then, let's ask if the patient feels that the medicine is helping them. Create a Yes/No field, name it "health_medicine_effect" and under field label, write "Do you feel the medicine is helping to improve your health?"
         * Finally, let's create a field to ask if the patient is experiencing side effects. To do so, create a multiple choice field (with checkboxes/multiple answers, as patients may be experiencing multiple side effects). Name the field "health_side_effects", and under field label write "Do you experience one or more of the following side effects?". Add the following options under Choices: "Dizziness", "Light-headedness", "Distracted", "Strong thirst", and "Moodiness"
+
+**Solution**
+* Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_05/Solution%20to%20exercise%2005.docx" download="Solution to exercise 05.docx">Download here</a>
+
+* Solution XML Template (compressed; unzip after download to use): <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_05/Solution%20to%20exercise%2005.zip" download="Solution to exercise 05.zip">Download here</a>
