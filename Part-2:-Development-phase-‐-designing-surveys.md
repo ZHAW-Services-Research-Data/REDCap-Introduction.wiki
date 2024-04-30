@@ -261,7 +261,7 @@ Clicking this button will open a pop-up window where we can specify the type of 
 * Copying a field will create a second instance of the field (including field type, field label, possible answers, etc.), but under a new name:
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_039.png]]
 
-### 2.5.1.5:
+### 2.5.1.5: Creating new survey instruments
 * One can create any number of survey instruments for a REDCap project.
 * Typically, one will want to create a single survey instrument per set of questions that participants need to answer.
     * For example, if we do a medical study, we may want to create a first survey instrument, where we ask the participants to provide their general information.
@@ -355,7 +355,7 @@ Clicking this button will open a pop-up window where we can specify the type of 
 * After completing all those settings, click save, and your survey should now be enabled. Note that now, a green shield with a checkmark is displayed under “Enabled as survey”, indicating that the survey is indeed enabled (Figure 81). If we at some point would need to change the survey settings, or take this survey instrument offline again, we can simply click this green shield, or the button saying, “Survey settings”.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_054.png]]
 
-##2.5.1.8: Making a medical questionnaire (1) - basic field and instrument operations
+##2.5.1.8: Exercise 03: Making a medical questionnaire (1) - basic field and instrument operations
 * In this exercise, you'll familiarize yourself with the basic operations that can be done with survey instruments and fields.
 * To start the exercise, you can either 1) adapt exercise 02, 2) Make a copy of exercise 02 and adapt this copy (in case you want to keep a copy of each exercise, or 3) find the model solution of exercise 2 ([2.3.1: Exercise 02: Making a new project](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#231-exercise-02-making-a-new-project)), load this xml file into REDCap, and adapt the model solution.
 * To solve the exercise, perform the following operations:
@@ -405,7 +405,7 @@ Clicking this button will open a pop-up window where we can specify the type of 
 * **Field note:** Optional short info, to be displayed under the displayed text. This can for example be an instruction, such as "Limit the answer to 5 words" or which unit should be used "[m]".
 * **Required fields:** One can mark fields as required, meaning that the value needs to be added. This is a **soft requirement**, and the user is warned, but **if a survey instrument is enabled as a survey, this becomes a hard requirement, and one can't proceed until the field is filled out.**
 
-### 2.5.2.2:
+### 2.5.2.2: Short text box and validation
 * Short text box fields allow the storage of short pieces of information, such as:
     * names
     * phone numbers
