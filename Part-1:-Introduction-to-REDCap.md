@@ -119,3 +119,73 @@ Note that it is possible to organize projects that belong together according to 
 
 * Any projects added to a folder this way, will now appear in that folder, under the "My Projects" page.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_010.png]]
+
+### 1.3.2: New project
+* Under the “New Project” page, one can create a new REDCap survey. In order to initiate the new project, a name has to be provided, that will be used to display the project under “My Projects”. Additionally, one has to provide a purpose for the project from the dropdown list. You will most likely select either “Practice/just for fun” or “Research”, depending on whether you are creating the project just to get to know REDCap, or you are preparing a survey you intend to use to collect actual data.
+* Additionally, one can also assign the project to a specific project category/folder, by checking the “Assign project to a Project Folder?” box, and subsequently checking one or more boxes, to select all project folders you want to add the project to. Note that if one does not assign the project to a specific folder, it will be listed under “Unorganized projects” on the “My projects” page.
+* It is also optionally possible (but highly recommended!), to include a description or goal for the project, under “Project notes”. This may facilitate understanding or finding the project for any collaborators, or for yourself in the future.
+* Lastly, one can select from what basis to start a new project:
+    1. Empty Project (blank slate): Select this option if you are designing a project from scratch, designing the survey entirely from the beginning.
+    1. Upload a REDCap project XML file: This option can be selected if you are using another project as the basis for your new survey. In this case, one can upload the xml file to import the structure of the old project, and adapt the new project from the old project structure.
+    1. Use a template: This last option can be chosen if you want to use one of the available REDCap templates on the ZHAW REDCap server.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_011.png]]
+
+**Exercise: Make a REDCap project:**
+* In this exercise, you should make a new project, and call it "Exercise 01: making a project"
+* Classify the project as "Practice/Just for fun"
+* Assign the project to a folder where you will save any future exercises. Note that you first may need to create a folder to do so
+* Enter a description of the project under "Project notes"
+* Start the project from a template, and select "Basic demography"
+* Finally, find the project in the "My projects" page
+* To see the solution to the exercise, you can view the next section:
+
+#### 1.3.2.1: Exercise 01: solution
+* First make a folder where you can store your new project.
+    * To do so, navigate to "My Projects", and click on "Organize".
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_012.png]]
+    * This will open a new pop-up window where you can create a new folder, by entering a new folder name, and clicking "Add".
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_013.png]]
+    * Then you can edit the folder, by changing the name, folder colour, and text colour. For example, I've made a folder with the name "REDCap_Training_Exercises", and assigned it a yellow colour, and black text colour.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_014.png]]
+* Next, you can create a new project by clicking the "New project" button 
+    * Note how the Project title, Project purpose, Project folder, and Project creation options have been filled out in the image below.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_015.png]]
+* After creating the project, it should now be visible under "My projects".
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_016.png]]
+
+### 1.3.3: Help and FAQ
+On the help and FAQ page, REDCap users can find a list of questions with answers, related to the use of REDCap. These questions are ordered according to the following topics, for ease of searching:
+* General
+* Project Setup/Design
+* Data Collection Instrument Design
+* Data Entry/Collection
+* Communicating from REDCap
+* Applications
+* Making Production Changes
+* Optional Modules and Services
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_017.png]]
+
+One can also use the keyword search to find specific topics. For example, if I have questions related to using Branching logic (discussed later in the training), I can search for “Branching logic”, and go to the “Data Collection Instrument Design”, to find questions related to using branching logic during the design of surveys.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_018.png]]
+
+### 1.3.4: Training Videos
+On this page, one can find a series of shorter (few minutes) to longer (approx. half an hour) videos related to different topics on the use of REDCap. These videos provide a good introduction to the use of REDCap, as well as a good way to refresh one’s knowledge on specific topics.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_019.png]]
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_020.png]]
+
+### 1.3.5: Profile
+On the “Profile” page, you can update your personal information, as well as change user preferences for REDCap. Under “Basic information”, users can input their name and contact details, including email and phone address. Additionally, here users can update/change their two-factor authentication (2FA) settings, to enable login with authenticator apps on smartphone such as Google authenticator or Microsoft authenticator. 
+
+Under “User preferences”, REDCap users may adjust their personal preferences related to formatting of date and time variables, number formatting, and standard delimiters for text (csv) based file input. This may be useful to adjust, if one knows that one will do repeated data import, from a standardized file type (e.g. when one always uses semicolon (;) separated csv files, containing numbers using comma (,) as field separator). Lastly, users can adjust the settings for notifications, related to messages from REDCap projects, in which they are participating.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_021.png]]
+_User profile_
+
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_022.png]]
+_User preferences_
+
+##1.4: Overview of project stages
+Now that you have had an introduction to the structure of the REDCap website, we will discuss the creation of a REDCap project and introduce the different project stages. We here give a brief overview of the different project stages, and then discuss them in more detail, in the next major sections of the training material.
+* **Development phase:** During the development phase, the project is designed and tested. This entails defining the settings and modules that are needed for the project, designing the survey instruments, testing the project using simulated data and testing of survey instruments (e.g. automated survey emails) by project collaborators.
+* **Production phase:** After the project has been designed and thoroughly tested in the development phase, it is moved to the production phase. Typically, the test data is removed in order to move from the production phase to the development phase, after which the actual data is collected.
+* **Clean-up/Analysis phase:** When data collection has been completed, the project is moved to the clean-up and analysis phase. During this phase, data collection is disabled, and no new entries can be added, unless the project is moved back to the production phase. This phase can be used to clean-up the data (e.g. remove incomplete entries that are not usable). Summary reports can be created directly in REDCap, and one can prepare output formats to export data or reports in a suite of different formats.
+* **Completed project:** Lastly, when a project has been marked as completed, it is no longer possible to interact with the project in any way. The project will no longer be listed under your projects, and data can no longer be exported. Note that the project and all data remain stored onto the REDCap server indefinitely, ensuring that the data is protected, but it can’t be interacted with until a REDCap administrator restores it to the Clean-up/analysis phase.
