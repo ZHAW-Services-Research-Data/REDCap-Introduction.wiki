@@ -26,3 +26,27 @@ Because REDCap allows the users to create reproducible projects, including versi
     * Support of longitudinal studies
     * Support of study arms
     * Support of randomization
+
+### REDCap principles
+#### Projects
+**Create a project**
+* From scratch
+* From a template
+
+**Project Flow**
+* Development
+    * Design, implement and test your instruments
+    * Ask others (colleagues, research staff) to test your survey/instrument
+    * Test data export
+* Production
+    * Data collection
+    * Changes of instruments are checked for potential data loss and keeping data integrity
+
+#### Users
+REDCap allows a fine granular definition of user access rights. When adding a person to a project, you can either choose custom user rights, or you can define roles, e.g. a role that only allows data input or a role that only allows de-identified data export for analysis. As a general guideline, grant access to project members as needed according to their role in the project and according to any other definitions from ethical approvals, collaboration contracts, etc. that might apply.
+
+### Recommended Training Materials
+* Videos available when logged in into REDCap
+* Detailed overview to get you started: [Overview and tutorial](https://redcap.vanderbilt.edu/consortium/videoplayer.php?video=redcap_overview03.mp4&title=A%20General%20Overview%20of%20REDCap&referer=redcap.zhaw.ch%7CGeneral)
+* Training for data entry staff: [Entry](https://redcap.vanderbilt.edu/consortium/videoplayer.php?video=data_entry_overview_02.mp4&title=An%20Overview%20of%20Basic%20Data%20Entry%20in%20REDCap&referer=redcap.zhaw.ch%7CData)
+* ZHAW REDCap Introduction Training
