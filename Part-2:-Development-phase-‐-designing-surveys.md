@@ -753,3 +753,19 @@ To see how the embedded field is displayed to the participants, you have to ente
 * Note that, while it is in principle possible to still make changes to survey instruments, as long as the project in still in development phase, it is highly recommended to not do so until you revert this setting to "not completed", to avoid errors, especially on collaborative projects.
 * For example, other users may start scheduling surveys, and your edits may jeopardize their scheduling, if you make changes to some survey fields (e.g. contact email fields).
 
+### 2.5.5.1: Exercise 07: Making a medical questionnaire (6) - Data sensitivity and obligatory fields
+* In this exercise, you'll practice how to ensure sensitive data is treated confidentially, and how to make fields obligatory.
+* To start the exercise, you can either 1) adapt exercise 06, 2) Make a copy of exercise 06 and adapt this copy (in case you want to keep a copy of each exercise, or 3) find the model solution of exercise 6 ([2.5.3.6: Exercise 06](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2536-exercise-06-making-a-medical-questionnaire-5---advanced-field-functions)), load this xml file into REDCap, and adapt the model solution.
+* To solve the exercise, complete the following tasks:
+    * Navigate to the "Patient information form".
+        * Here, the first name, last name, birth date, and email address of the patient are sensitive, as they can identify the patient, and should not be exported in the final dataset. Mark for all these variables as "Identifier" in the dataset.
+        * We also can't contact our patients unless we have an email address. Therefore, mark this field as a required field.
+    * Navigate to the "Health assessment form".
+        * Here, we may need the overall assessment of health to perform our analyses. Therefore, also mark the "health_overall" field as required.
+    * Navigate back to the list of instruments, and make a screenshot of the instruments.
+    * Finally, navigate back to the project settings, and mark that we are done with the design of the survey instruments.
+
+**Solution**
+* Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_07/Solution%20to%20exercise%2007.docx" download="Solution to exercise 07.docx">Download here</a>
+
+* Solution XML Template (compressed; unzip after download to use): <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_07/Solution%20to%20exercise%2007.zip" download="Solution to exercise 07.zip">Download here</a>
