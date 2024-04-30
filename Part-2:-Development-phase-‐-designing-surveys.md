@@ -35,3 +35,65 @@ When using this option, a project will be created with no surveys/instruments pr
     * Help and information
 
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_004.png]]
+
+### 2.2.1.1: REDCap page navigation
+* From the page navigation, you can easily navigate to the “My Projects” page, or to the home screen, by clicking on the big “REDCap” icon.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_005.png]]
+
+### 2.2.1.2: Project home and navigation
+* This pane can be used to quickly navigate to the most important pages in a project. From here, we can navigate to the different project tabs, which will be explained below.
+* Additionally, it displays the current production status.
+* Notice for example that in Figure 31, the status of this project is set to “Development”.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_006.png]]
+
+### 2.2.1.3: Data collection
+* In this pane, one can navigate to the panels used for data collection, including the survey distribution tools, that are used to set up manual or automated survey invitations, the record status dashboard, which is used to display data entries, and the add/edit records page, which can be used to input or edit data.
+* These functions will be explained in more detail later, when we get to the point where we start entering data for the project.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_007.png]]
+
+### 2.2.1.4: Applications
+* This pane can be used to navigate to a diverse suite of functions related to the project, some you may need, but many you will not.
+* For now, don’t pay too much attention to the individual functions, we will cover those that you will use in more detail later.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_008.png]]
+
+### 2.2.1.5: External modules
+* REDCap has the possibility to include external modules for use, that can help with specific project needs and functions.
+* As a new project typically has no external modules enabled, this pane appears empty.
+* Unless your project has some very specific needs, you probably won't need this function, but we nonetheless explain below, how one can enable the use of external modules.
+* For some external modules that are not yet enabled on the ZHAW REDCap server, you may need to contact an administrator first ([researchdata@zhaw.ch](mailto:researchdata@zhaw.ch))
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_009.png]]
+
+### 2.2.1.6: Help and information
+* The final pane leads back to the video and FAQ pages that were discussed above, or can be used to contact the REDCap administrators, in case of an issue.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_010.png]]
+
+### 2.2.1.7: Project home tab
+* When navigating to the project, four tabs will be opened by default, that you can navigate to: “Project home”, “Project setup”, “Other functionality”, and “Project revision history”.
+* The first tab, “Project Home”, shows the basic information about the project: the current users (for this project, there is only one user, moen), and until when they have access to the project.
+* We can also see project statistics, such as the number of records included in the project, the last activity, and the total space needed, and if there are any calendar events planned (e.g. surveys that will be sent on specific days).
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_011.png]]
+
+### 2.2.1.8: Project setup
+* This tab allows users to adjust the settings of a project, as well as move the project forward through the development stages.
+* This will also be the default tab you will go to, when opening a project, and will guide you through the creation of the project. 
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_012.png]]
+
+### 2.2.1.9: Other functionality
+* In the “Other functionality tab”, we can see the Project Status, and perform a number of additional actions, including:
+    * Marking the project as complete
+    * Copying of project data
+    * Making a copy of the project (i.e. creating a project cloned from the current one)
+    * Downloading project structure or data in an XML file (that can be used to make a new project, as discussed in [2.1.2: Starting a project from an existing project XML file](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#212-starting-a-project-from-an-existing-xml-file)
+    * Using the REDCap API functionality (discussed later).
+
+* Most of these functions will only occasionally be used, and caution should be taken care when performing these actions, especially the deletion of projects and data!
+* Although the backup system can help recover such loss of data, it is much better to avoid than solve this problem. Better to leave an inactive project that you don’t need on the server, than accidentally deleting one you may still need.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_013.png]]
+
+### 2.2.1.10: Project revision history
+* In this tab, you can see the saved versions (i.e. version controlled copies) of the data dictionary.
+* REDCap has the built-in function to allow you to save your data dictionary (a structured file, containing the information of your survey instruments).
+* This lets users revert to previous versions, if the changes made are later found to be not useful.
+* We recommend to regularly perform such a backup of the data dictionary, especially when planning back changes to the survey instrument.
+* It is demonstrated later in these training materials how to make such backups of your instruments.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_014.png]]
