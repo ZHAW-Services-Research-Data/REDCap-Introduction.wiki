@@ -1,6 +1,6 @@
 In this first section, we will introduce users to the principles of REDCap, give an overview of the REDCap website structures and features, and introduce how to create and manage REDCap projects.
 
-## 1.1: Read before starting
+# 1.1: Read before starting
 ### 1.1.1: About REDCap
 REDCap (Research Electronic Data Capture) is a secure web application, developed by Vanderbilt University, for the design and management of surveys and databases. The software is used by more than 6500 institutions, including more than 80 institutions in Switzerland. REDCap is available for use at no cost for Consortium members (non-profit organizations), such as the ZHAW. The software allows one to design surveys, collect data, process it (i.e. making calculations, summaries), and exporting the output to a suite of formats, including text-based output files (e.g. csv files), and data objects usable directly in statistical software (csv files + Rdata scripts, Stata scripts, SPSS scripts, Tableau scripts, to read in the data and prepare it for statistical analysis).
 
