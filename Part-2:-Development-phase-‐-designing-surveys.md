@@ -224,7 +224,7 @@ When using this option, a project will be created with no surveys/instruments pr
 * To create a new field, one can simply press the "Add field" button on the Survey instrument. To do so, navigate first to the online designer, by clicking the "Designer" link:
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_029.png]]
 
-* This will take you to a list of the survey instruments. Note that all REDCap projects come with a first survey instrument (Form 1) by default, containing a single identifier field (record_id). For more information, see [2.5.2.1: General field information, and Record ID]()
+* This will take you to a list of the survey instruments. Note that all REDCap projects come with a first survey instrument (Form 1) by default, containing a single identifier field (record_id). For more information, see [2.5.2.1: General field information, and Record ID](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2521-general-field-information-and-record-id)
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_030.png]]
 
 * To edit a survey instrument, click its name, and this will take you to a list of all the fields in that survey instrument.
@@ -232,7 +232,7 @@ When using this option, a project will be created with no surveys/instruments pr
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_031.png]]
 
 To add a new field, click the "Add field" button. Note that the position of the field will depend on what button you click: for example if we click the button between the "birthdate" and "visitdate" field, a new field will be created in between the two.
-Clicking this button will open a pop-up window where we can specify the type of field, as well as its characteristics. See [2.5.2.1: General field information, and Record ID](). Each field needs to receive a unique variable name, for it to be stored and used in the project.
+Clicking this button will open a pop-up window where we can specify the type of field, as well as its characteristics. See [2.5.2.1: General field information, and Record ID](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2521-general-field-information-and-record-id). Each field needs to receive a unique variable name, for it to be stored and used in the project.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_032.png]]
 
 ### 2.5.1.2: Deleting fields
@@ -433,7 +433,7 @@ Clicking this button will open a pop-up window where we can specify the type of 
 
 #### 2.5.2.2.1: Exercise 04: making a medical questionnaire (2): field validation
 * In this exercise, you'll familiarize yourself with field validation, for different types of variables.
-* To start the exercise, you can either 1) adapt exercise 03, 2) Make a copy of exercise 03 and adapt this copy (in case you want to keep a copy of each exercise, or 3) find the model solution of exercise 3 ([2.5.1.8: Exercise 03]()), load this xml file into REDCap, and adapt the model solution.
+* To start the exercise, you can either 1) adapt exercise 03, 2) Make a copy of exercise 03 and adapt this copy (in case you want to keep a copy of each exercise, or 3) find the model solution of exercise 3 ([2.5.1.8: Exercise 03](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2518-exercise-03-making-a-medical-questionnaire-1---basic-field-and-instrument-operations)), load this xml file into REDCap, and adapt the model solution.
 * To solve the exercise, adapt the project with the following changes
     * Navigate to the "Patient information" form.
         * We may want to add a way to contact our patient. Add a new Short text box field, name it "patient_email", add "Patient contact email address" as the field label, and under "Validation", select "Email".
@@ -443,6 +443,22 @@ Clicking this button will open a pop-up window where we can specify the type of 
         * Edit the "visit_date" variable, selecting "Date D-M-Y" under "Validation". We may only be interested in visits from 2023 on, so under minimum, enter "01-01-2023".
 
 **Solution**
-* Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_03/Solution%20to%20exercise%2003.docx" download="Solution to exercise 03.docx">Download here</a>
+* Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_04/Solution%20to%20exercise%2004.docx" download="Solution to exercise 04.docx">Download here</a>
 
-* Solution XML Template (compressed; unzip after download to use): <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_03/Solution%20to%20exercise%2003.zip" download="Solution to exercise 03.zip">Download here</a>
+* Solution XML Template (compressed; unzip after download to use): <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_04/Solution%20to%20exercise%2004.zip" download="Solution to exercise 04.zip">Download here</a>
+
+### 2.5.2.3: Notes box
+* Whereas the "Short text box" field is most useful for gathering short, text based answers (especially those that follow predictable patterns and can be validated), it is less suited for gathering longer, less structured text-based answers.
+* For such questions, the "Notes box" field is most useful.
+* This field can be used to collect for example opinions, or extensive descriptions that are asked from survey participants. For example:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_059.png]]
+
+### 2.5.2.4: Calculated fields
+* Calculated fields are fields that can be calculated from previously entered data, or from standard values, but where (for the calculation) no extra input from the participant is needed.
+* Therefore, contrary to most other fields, participants will not be prompted to enter data.
+* Instead, one can use the calculated field either to display the calculation to the participant, or simply for later use during data analysis.
+* For example, we could use the calculated field to calculate the number of days between the birth of a baby, and the visit to the hospital for a medical checkup. This would look something like this:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_060.png]]
+
+* Note that when you create the calculated field, you need to enter an equation. In this equation, you can use special functions, and refer to already collected variables, by enclosing the variable name between square brackets (piping; e.g. "[birthdate]"). More on these special functions and piping is explained later in this training material.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_061.png]]
