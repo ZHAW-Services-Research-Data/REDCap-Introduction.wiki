@@ -97,3 +97,43 @@ When using this option, a project will be created with no surveys/instruments pr
 * We recommend to regularly perform such a backup of the data dictionary, especially when planning back changes to the survey instrument.
 * It is demonstrated later in these training materials how to make such backups of your instruments.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_014.png]]
+
+# 2.3: Main project settings
+* When a project has been created, we should define the main settings to be used for the project.
+* To do so, navigate back to the "Project setup" tab ([2.2.1.8: Project setup](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2218-project-setup))
+* Here, you can see that the first section covers the main settings that will be used for the project. Three main settings can be adjusted:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_015.png]]
+
+1. **Use surveys in the project:** This setting allows to change whether the project will use surveys (i.e. where external participants will be asked to provide data, through questionnaires), or whether data will be entered only by project users with a REDCap account. 
+1. **Use longitudinal data with defined events:** In a classic survey, we would design several survey instruments that are only used a single time each. If, however, we want to design surveys or questionnaires, in which a certain instrument is repeated a finite number of times, we can enable this option. This will allow us to repeat certain instruments (i.e. have participants fill out parts of the survey multiple times), and to schedule the use of this instrument to certain time conditions, or if certain conditions have been fulfilled (see "scheduling" later in the training material). 
+1. **Use the MyCap participant-facing mobile app:** This setting allows you to use the participant app, to have participants enter data via an Android/Iphone app. This is only possible for classical surveys, not when using longitudinal data.
+
+* After choosing these options, we can now inform REDCap that the main settings of our project are set, and we are ready to move on to the next step.
+* To do so, click the “I’m done!” button under “Main project settings”.
+* This section should now display that this step is now completed.
+* Note that it still possible to change these settings, even after the task has been marked as completed. It is however strongly recommended not to do so, to avoid loss of data or past work.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_016.png]]
+
+## 2.3.1 Exercise 02: Making a new project
+* In this exercises of the course, you'll learn how to construct a REDCap project to make a questionnaire asking participants of a medical study about their doctor visits.
+* During subsequent exercises, you will update this project with new functionality, until you finally will have created a full REDCap survey.
+* If you only want to learn some specific functions, you don't have to go through all exercises. The solution template of the previous exercise will always be provided, so you can continue to work with this template.
+* You can also use this template solution to check your solution against the template, by reading in the solution XML file in REDCap (see [2.1.2: Starting a project from an existing project XML file](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#212-starting-a-project-from-an-existing-xml-file)), and looking at the example solution in REDCap.
+
+**Exercise: Making a new project, and define the settings**
+* In this exercise, you'll simply make the project, name it, and define the main settings.
+    * Click "+ New project" to start making your project.
+    * Name your project "Exercise 02: Making a medical questionnaire"Exercise 02: Making a medical questionnaire".
+    * Assign the project to a folder with the stored exercises.
+    * Under project description, fill out "In this project, you'll learn how to make a REDCap questionnaire, to ask patients about their doctors visits."
+    * Use the "Empty project (blank slate)" to create an empty project.
+    * Click "Create project" to initiate your new project.
+* Now, you can set the main settings of your project.
+    * Enable the use of surveys in the project
+    * Enable the use of longitudinal data
+* Finally, mark your settings as complete, to indicate that the project is ready to start creating the survey instruments.
+
+**Solution**
+* Word document containing the solution: <a href="Exercise_Solutions/Exercise_02/Solution to exercise 02.docx" download="Exercise_02.docx">download here</a>
+
+* Solution XML Template: <a href="Exercise_Solutions/Exercise_02/Solution to exercise 02.docx" download="Exercise_02.xml">download here</a>
