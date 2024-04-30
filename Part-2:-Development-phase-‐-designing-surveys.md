@@ -191,7 +191,7 @@ When using this option, a project will be created with no surveys/instruments pr
 
 * After creating and assigning project users to Data access groups, we can add the users to any of the DAGs, and on the Record Status Dashboard, we can assign records to one of the DAGs, so only the appropriate people can see those records.
 
-#2.5: Designing the survey instruments and field types
+# 2.5: Designing the survey instruments and field types
 * After you’ve set the main settings of the project, you can start developing the survey instruments.
 * Please draft your questions and answer options before you start designing the survey instruments and review them with the project team.
 * In this section, we’ll walk through the process of developing several survey instruments, the different types of variables and fields we can include in our survey instruments, and some other more specific functions including calculated fields, branching logic, field embedding, and piping.
