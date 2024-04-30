@@ -462,3 +462,24 @@ Clicking this button will open a pop-up window where we can specify the type of 
 
 * Note that when you create the calculated field, you need to enter an equation. In this equation, you can use special functions, and refer to already collected variables, by enclosing the variable name between square brackets (piping; e.g. "[birthdate]"). More on these special functions and piping is explained later in this training material.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_061.png]]
+
+### 2.5.2.5: Multiple Choice - Drop-down list (single answer)
+* “Multiple choice” field labels, allow us to present participants with a set number of choices, from which they can choose.
+* Answers will be displayed to participants as a drop-down list, where they can select the answer they want to input.
+* This can help to streamline answers, by avoiding that participants enter the same answer, but slightly different than others.
+* REDCap can efficiently store such data, if you provide a set of distinct possibilities, that the participant can choose from.
+* To do so, go to the box labeled “Choices (one choice per line)”, and add the different possible answers, one per line. For example:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_062.png]]
+
+* Note that after you enter these options, REDCap opens a new pop-up box, informing you that “Raw values for choices were added automatically” (see Figure below), and that numbers have been added to the box where you added the options.
+* This because behind the scenes, REDCap encodes and stores multiple choice answers using numbers, rather than using the full text.
+* This approach is more efficient in terms of memory usage, and allows REDCap to perform actions on the data more quickly.
+* Alternatively, you can add numbering e.g. 0 for the answer "Nein" and 1 for the answer "Ja" manually or even change automatically added raw values for choices.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_063.png]]
+
+* This does not affect user experience much, but **may affect if data is added through upload of CSV files**: in this case, **multiple choice options must also be encoded with the numbers in the CSV file**, for the upload to work. But don’t worry too much about this for now: if one were to upload a CSV file with data, and multiple-choice answers are stored as text rather than numbers, REDCap will warn you about this issue.
+* Additionally, one can select the option “Enable auto-complete for this drop-down”. This option allows users to type one of the answers, and the fitting answer will be suggested. This can become very useful, when there are many options to choose from. 
+
+### 2.5.2.6: Multiple Choice - Radio buttons (single answer)
+Radio button fields can be created the exact same way as the drop-down list ([2.5.2.5: Multiple choice - Drop-down list (single answer)](https://confluence.zhaw.ch/pages/viewpage.action?pageId=119419023)).
+The only difference being, that here results will be displayed as a series of answers, one of which can be selected:
