@@ -137,3 +137,56 @@ When using this option, a project will be created with no surveys/instruments pr
 * Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_02/Solution%20to%20exercise%2002.docx" download="Solution to exercise 02.docx">Download here</a>
 
 * Solution XML Template (compressed; unzip after download to use): <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_02/Solution%20to%20exercise%2002.zip" download="Solution to exercise 02.zip">Download here</a>
+
+# 2.4: User rights management
+* After we have created a project, we need to manage who can access the project, modify it, and import or export data.
+* REDCap has built-in functionality to add users with specific user rights, and to modify those rights.
+* To navigate to the user rights, you can click the “User rights” link in the “Applications” section, on the left of the screen:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_017.png]]
+
+* The person who created the project will have access to most user rights by default, including the right to add people or change their user rights. See for example:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_018.png]]
+
+* Note that it is also possible (see upper left corner of the image above) to limit the time for which a user has user access rights.
+* The default (blank) means unlimited access.
+* User access rights can be added in two ways: 1) with custom rights, or 2) according to a role:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_019.png]]
+
+* These different options are discussed in more detail in the next sections:
+
+## 2.4.1: Adding users with custom rights
+* When adding a new user with custom rights, the administrator will be prompted to select for each of the individual rights whether the user should have access.
+* This includes the right to add users, change rights, change the design and setup of the project, use and manage tools for survey distribution, use and manage data import or export tools, add data, delete data, change data, or use API’s.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_020.png]]
+
+* Especially when sensitive data is involved, one should carefully consider the user rights that are assigned.
+* For example, not every user should perhaps have the rights to export sensitive data, and therefore, one may want to specify that for such users, "Identifier fields" should be removed (see figure above).
+
+## 2.4.2: Adding users according to user roles
+* One way that user right management can be facilitated is by creating user roles.
+* This may be especially important when working with large groups of collaborators needing different rights.
+* This functionality allows the creation of specific roles, already set with specific access rights, to which the project users can be assigned.
+* For example, if we have people working on the project who will be involved in data analysis and interpretation, but who will not be involved in the data collection, we can create a role called “data analyst” with the specific rights:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_021.png]]
+
+
+* In this case, we want to give those data analysts the right to view and export data, but not to enter, change, or delete data.
+* Furthermore, to ensure data anonymity, we want to ensure that the exported data the data analysts gets to see is already anonymized and any identifiers (email addresses, names, phone numbers) are removed from the exported dataset (other users can still see identifiers if indicated by the user rights, data will therefore not be deleted from the dataset):
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_022.png]]
+
+* After we have created this role, we can now assign new or already existing project users to this role.
+
+## 2.4.3: Data Access Groups (DAGs)
+* A last way in which access rights can be managed is via so-called Data access groups.
+* Data access groups are groups of users, that have only rights to see /export/add/change specific subsets of the total dataset.
+* For example, imagine you’re doing a large medical study, involving several of the hospitals throughout Switzerland. You want the medical staff of each hospital to be able to add or change data for their patients. But at the same time, they should not be able to access the data of any of the other hospitals.
+* The solution exists in the creation of data access groups for each of the hospitals.
+* That way, all the staff from one university (i.e. one access group) have rights to the data from all patients treated in this hospital, but not to the data of patients from other hospitals.
+* To create Data access groups, click on the “DAGs” link on the left side of the screen, in the “Applications” section:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_023.png]]
+
+* This will open a page, where you can create specific Data access groups, and assign users to one or more groups:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_024.png]]
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_025.png]]
+
+* After creating and assigning project users to Data access groups, we can add the users to any of the DAGs, and on the Record Status Dashboard, we can assign records to one of the DAGs, so only the appropriate people can see those records.
