@@ -631,3 +631,125 @@ The only difference being, that here results will be displayed as a series of an
 * Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_05/Solution%20to%20exercise%2005.docx" download="Solution to exercise 05.docx">Download here</a>
 
 * Solution XML Template (compressed; unzip after download to use): <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_05/Solution%20to%20exercise%2005.zip" download="Solution to exercise 05.zip">Download here</a>
+
+## 2.5.3: Advanced functionality for fields and survey instruments
+* In this part of the training material, we'll introduce more complex functionality that can be used with REDCap fields and survey instruments.
+* This includes branching logic (making fields conditional), piping (using stored information from other fields), using action tags (assigning special actions or functionality to fields), and using smart viariables.
+* Use advanced functionality for the fields of survey instruments at the end (embed fields and add branching logic after all questions have been entered)
+
+### 2.5.3.1: Variable piping
+* Piping is a way in which we can use previously collected information in our survey instruments, and refer to it in a suite of spaces, including (but not limited to) in field labels, multiple choice options, descriptive texts, survey invitation emails, etc.
+* This can be a very useful tool, to remind participants of their answer, personalize emails or messages, and use pre-existing information for calculations.
+* To use piping, we can use square brackets [], with the variable name enclosed, to refer to an existing variable.
+* For example, if we want to refer to a variable called “participant_age”, we would use [participant_age].
+* You can also read more about piping when you click the “piping” button under “how to use”, in the pop-up window in REDCap.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_085.png]]
+
+### 2.5.3.2: Branching logic
+* Sometimes, it does not make sense to ask participants a question if they have given a specific answer before.
+* For example, imagine you're doing a medical study, where you want to ask people whether they experienced side effects from a specific drug.
+* Luckily, REDCap has a built-in function, that allows us to design surveys in such a way, that certain questions are hidden from the participants, unless they fulfill certain criteria.
+* Although you may say that seeing an extra question is not such a problem, things get more complicated when you have many questions that only need to be filled out by certain participants: you don’t want to overwhelm your participants with a list of 100 questions, if they will only need to fill out 10 of those in the end.
+* Here, branching logic provides the solution: it allows us to specify whether a question is shown, depending on the previous answers given.
+* Branching logic can be accessed by clicking the green branching arrows, at the top of a variable field:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_086.png]]
+
+* If we click the green branching arrows, a new pop-up window will open, where we can specify the conditions under which this field/question is presented to the participant.
+* Here, the conditions can be entered two ways: by writing them out in code form, or by selecting the conditions from the Drag-N-Drop logic builder.
+* Start out by using the second option, but doing so will create the code as well, for you to see:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_087.png]]
+
+* To do so, simply select the conditions you want to apply from the left side of the logic builder to the right side.
+* When applying these conditions, one can choose whether all specified conditions need to be true, or any.
+* Note however that for more complex conditions, where for example condition A has to be true, and either condition B or condition C needs to be true, one has to use the coding approach for the branching logic, as these conditions are too complex to build with the Drag-N-Drop option.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_088.png]]
+
+* Note that REDCap has automatically translated these conditions for the branching logic to code form.
+* In REDCap, Variable names (for branching logic, piping, calculated fields) are referred to in square brackets, whereas values are referred to between apostrophes.
+* Note also, that REDCap stores the multiple-choice answers as numbers.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_089.png]]
+
+### 2.5.3.3: Action tags
+* Action tags are ways to add special functions or characteristics to our fields.
+* The action tags can be added when adding a field, by clicking the "Action tags/Field annotation" part at the bottom of the pop-up window, when editing fields:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_090.png]]
+
+* Clicking in the "Action Tags/Field Annotation" field will open a new pop-up window, where action tags can be added, as well as the logic when the action tags should be applied:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_091.png]]
+
+* We will not discuss every single action tag in detail here, but give a couple of useful examples. For a full list, click the red "@Action tags" button, to view a list of action tags.
+* Examples:
+    * "@CHARLIMIT": Limit the number of characters that can be entered in a response by participants
+    * "@HIDDEN": Hide a field from view for the participants. This can be handy for example when you may wish to calculate a field, without the participants seeing the calculation.
+    * "@FORCEMINMAX": Normally, the minimum/maximum values for field validation only yield a warning, but this action tag will force the limits through validation.
+    * "@IF": Used to build conditional statements for the action tags.
+    * "@MAXCHECKED": Limits the number of answers that can be checked in a multiple choice question.
+    * "@MAXCHOICE": Limits the number of times a single answer from a multiple choice option can be picked, accross all participants (e.g. when dividing participants in groups, limit the nnumber of entries per group).
+    * "@TODAY": Obtain the day at which the survey is opened/filled out by the participant.
+
+### 2.5.3.4: Smart variables
+* Smart variables are a special type of variables that we can refer to in REDCap field labels, emails, etc.
+* Referring to smart variables works similar as piping, by enclosing the variable name in square brackets [].
+* Contrary to regular piping, smart variables are not variables that we collected from survey participants. Instead, smart variables refer to variables that are linked to the project structure, information of the REDCap user, email links, etc.
+* We will again not give a complete link of all smart variables, but will provide some examples below. To get a complete list of all smart variables, you can, from the "edit field" pop-up window, click the green "Smart variable" button:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_092.png]]
+
+* Examples:
+    * [user-email]: Fetch the email address of the current REDCap-user.
+    * [record-name]: Fetch the name of the current record in the REDCap project.
+    * [instrument-name]: Fetch the name of this survey instrument.
+    * [new-instance]: Create a new instance of this survey instrument (for repeating instruments only, see later).
+* Additionally, smart variables can be used to calculate some simple statistics, for example:
+    * [aggregate-mean:fields:parameters]: Calculated the mean value accross the records in the projects, for the field(s) specified
+    * [pie-chart:field:parameters]: Create a pie chart for the field values.
+
+### 2.5.3.5: Field embedding
+* In some cases, different fields/questions may be connected to each other, and in this case, we may wish to present the fields together.
+* Here, field embedding can help. Field embedding is a way to link and display questions together.
+* Note that under “Variable name”, there is a button with extra explanation on Field embedding, right next to the “Piping” button.
+* To embed one field in another, put the name of the field that has to be embedded in curly brackets, and place it in the field label of the other field.
+* E.g. to embed question B in question A, we place {question_b} in the Field label of question A:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_093.png]]
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_094.png]]
+
+Note however that the field label of question B is not copied along in the field label of question A, and you have to write it again!
+To see how the embedded field is displayed to the participants, you have to enter e test record.
+
+### 2.5.3.6: Exercise 06: Making a medical questionnaire (5) - Advanced field functions
+* In this exercise, you'll practice some of the more advanced functions you can use with survey fields. 
+* To start the exercise, you can either 1) adapt exercise 05, 2) Make a copy of exercise 05 and adapt this copy (in case you want to keep a copy of each exercise, or 3) find the model solution of exercise 5 ([2.5.2.17: Exercise 05](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#25217-exercise-05-making-a-medical-questionnaire-4---adding-additional-field-types)), load this xml file into REDCap, and adapt the model solution.
+* To solve the solution, complete the following tasks:
+    * Navigate to the "Doctor visitation form".
+        * Create a new variable, to determine the total dosage of medicine prescribed per week. To do so, create a calculated field called "visit_dosage_per_week", and write "Total dosage per week" as the field label. In the equation, pipe the "visit_medicine_dosage" and "visit_medication_frequency", and multiply them to calculate the weekly dosage. This field may be of interest for the analysis, but not so much to see for the doctor who fills out the report. Therefore, use an action tag to hide the field in the survey.
+        * We also may want to ask which medicine is prescribed, if the doctor selects "other" on the "visit_prescr_medicine" field. Create a new short text box field under this field, and name it "visit_prescr_other". Under the field label, add "If other, which?". It only makes sense to show this field if the doctor actually indicated "other" in the previous question. Use branching logic, to hide the question unless the doctor has chosen the other option.
+        * Lastly, we can imbed this field on the question above, so it appears directly in the multiple choice question. Change the "other" answer to "Other. If so, please specify: ", and embed the field directly after the answer.
+
+**Solution**
+* Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_06/Solution%20to%20exercise%2006.docx" download="Solution to exercise 06.docx">Download here</a>
+
+* Solution XML Template (compressed; unzip after download to use): <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_06/Solution%20to%20exercise%2006.zip" download="Solution to exercise 06.zip">Download here</a>
+
+## 2.5.4: Making snapshots of instruments
+* Now that you have created your instruments, it may be wise to make a snapshot of it.
+* When we are editing surveys, we may want to experiment with new ideas of formats  from time to time, but still be able to revert to previous versions, when the idea doesn’t pan out. 
+* Here, snapshots allows users to "version control" survey instruments, making it easy to revisit changes made in the past, or revert the survey instruments to a previous state, if you are unhappy with the new changes.
+* We recommend you make snapshots regularly, especially on projects with many users. It does not take much space, and may save you a lot of time in the future!
+* One can see the different snapshots of a project when one navigates to the “Project revision” tab, starting from the project home or project setup page. There, you will see a list of the current snapshots that have been saved so far:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_095.png]]
+
+* To make a new snapshot, navigate to the “online designer” page. There, at the top of the page, you’ll find a button “Create snapshot of instruments”:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_096.png]]
+
+* Click this button, and a new snapshot will be created. Now, a now snapshot will have appeared in the snapshot list.
+* The new snapshot can be compared with the previous one, and the dictionary table downloaded, to revert the project to a previous state.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_097.png]]
+
+## 2.5.5: Marking the survey as completed
+* Now that we have finished designing and enabled our survey instruments, we can mark them as complete in the “project setup” page.
+* To do so, navigate back to the “Project setup” tab.
+* There, under “Design your data collection instruments & enable your surveys”, you can now click the “I’m done” button, to mark the survey instruments as completed.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_098.png]]
+
+* Note that, while it is in principle possible to still make changes to survey instruments, as long as the project in still in development phase, it is highly recommended to not do so until you revert this setting to "not completed", to avoid errors, especially on collaborative projects.
+* For example, other users may start scheduling surveys, and your edits may jeopardize their scheduling, if you make changes to some survey fields (e.g. contact email fields).
+
