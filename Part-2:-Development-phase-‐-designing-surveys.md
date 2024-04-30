@@ -134,6 +134,6 @@ When using this option, a project will be created with no surveys/instruments pr
 * Finally, mark your settings as complete, to indicate that the project is ready to start creating the survey instruments.
 
 **Solution**
-* Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Exercise_Solutions/Exercise_02/Solution to exercise 02.docx" download="Solution to exercise 02.docx">download here</a>
+* Word document containing the solution: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/raw/main/Exercise_Solutions/Exercise_02/Solution%20to%20exercise%2002.docx" download="Solution to exercise 02.docx">download here</a>
 
 * Solution XML Template: <a href="https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Exercise_Solutions/Exercise_02/Solution to exercise 02.xml" download="Solution to exercise 02.docx">download here</a>
