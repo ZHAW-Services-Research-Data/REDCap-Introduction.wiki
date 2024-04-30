@@ -486,7 +486,143 @@ The only difference being, that here results will be displayed as a series of an
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_064.png]]
 
 ### 2.5.2.7: Checkboxes (multiple asnwers)
-* Whereas the drop-down lists ([2.5.2.5: Multiple choice - Drop-down list (single answer)](https://confluence.zhaw.ch/pages/viewpage.action?pageId=119419023)) and radio buttons ([2.5.2.6: Multiple choice - Radio buttons (single answer)](https://confluence.zhaw.ch/pages/viewpage.action?pageId=119419036)) work well when the participants need to give a single answer, on some questions, we may expect more than a single answer.
+* Whereas the drop-down lists ([2.5.2.5: Multiple choice - Drop-down list (single answer)](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2525-multiple-choice---drop-down-list-single-answer)) and radio buttons ([2.5.2.6: Multiple choice - Radio buttons (single answer)](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2526-multiple-choice---radio-buttons-single-answer)) work well when the participants need to give a single answer, on some questions, we may expect more than a single answer.
 * In this case, the “Checkboxes” field, allows us to store more than a single answer for a question. 
 * In this format, you can enter a question and answers in much the same way as you did for the other multiple choice fields. However, contrary to the other field types, the answers will be diplayed in a list with checkboxes, where participants can select one or more of the answers. For example:
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_065.png]]
+
+### 2.5.2.8: Yes/No field
+* In case of questions, where the answer will be a binary yes/no choice, we can use the REDCap “Yes – No” field type.
+* Behind the scenes. REDCap efficiently stores the answer to such questions, by storing the “Yes” answer as a “1”, and the “No” answer as a “0”. Similarly as to the multiple choice questions), the yes and no answers are listed as options, with 1 and 0 respectively.
+* However, contrary to the multiple choice fields, we here can't change the answers or the encoding.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_066.png]]
+
+### 2.5.2.9: True/False fields
+* To store binary data, REDCap can also use True/False fields. True/False fields function in exactly the same way as Yes/No fields do: the choices can’t be changed in the True/False fields, and correspond to 1=True, 0=False. 
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_067.png]]
+
+### 2.5.2.10: Signature field
+* With signature fields, survey participants can be asked to digitally input their signature, by drawing it on the screen of a tablet, or computer with touch screen.
+* Note that this is not possible in combination with regular screens, and therefore one should only use these function if surveys will be collected using devices with touch screens.
+* Collecting signatures may be important for consent reasons, but also limit anonymity, and should therefore be handled/stored with care, and be marked as identifying information.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_068.png]]
+
+### 2.5.2.11: File upload field
+* Aside from prompting just text info, REDCap also allows users to upload documents.
+* Such a function can come in handy when some of the data is not easily included through a text prompt, or consists of non-text data.
+* For example, imagine that you are doing a medical study, and as part of the study, participants undergo an X-ray scan.
+* A “File upload” field allows participants or doctors to attach the X-ray image to the rest of the data.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_069.png]]
+
+### 2.5.2.12: Slider field
+* For some questions, we may want participants to evaluate or score a question using a quantitative scale. This can easily be done by using so-called “slider” fields in REDCap.
+* Such slider fields provide a visual indication of a quantitative evaluation. 
+* To make a slider field, we need to define the range of values that we want the variable to cover (e.g. 0-100).
+* Additionally, REDCap allows us to provide up to three text values, to indicate qualitatively what these quantitative values correspond to. This may help participants to better understand the scaling. Here, we can for example enter "bad", "medium", "good".
+* You can also check the “Display number values”, so participants can see the score, not just the visual slider.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_070.png]]
+
+* After you click “save”, the new slider field should have appeared in the instrument, with a slider button:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_071.png]]
+
+### 2.5.2.13: Descriptive text field
+* To provide some information to our participants, we can use “Descriptive text” fields. These fields allow us to convey information to the participants, without them needing to fill out anything.
+* In other words, these fields are purely informative, and do not store any participant responses.
+* Additionally, we can use these “Descriptive text” fields to embed files, or videos/links in the survey.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_072.png]]
+
+#### 2.5.2.13.1: Video/Image/PDF embedding
+* Videos or files (image/pdf) can be embedded in REDCap in three ways, using descriptive text fields:
+
+1. Embedding with links from video-platforms
+1. Inclusion of local files
+1. Embedding videos using HTML-code and iframe
+
+**1. Embedding with links from video-platforms**
+* Videos from large video-platforms (e.g. YouTube, Vimeo) can be directly embedded in descriptive text fields.
+* To do so, create a new text descriptive text field, and add a field label (optional) and variable name (obligatory)
+* Next, on the right side, add the video link under "Embed an external video".
+    * Here, one can choose if the video is embedded in the text, or opened in a new pop-up window.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_073.png]]
+
+* Now, the videos should be displayed in the survey
+
+**2. Embedding local files**
+* Local files can also be embedded in descriptive text fields
+* This includes video files, pdf files, audio files, and images
+* Note that videos that are attached as files, are attached as downloadable links, and can not be embedded in the text.
+* Links, images, pdfs. and audio files can be embedded.
+* To add a local file, first create a new text descriptive text field, and add a field label (optional) and variable name (obligatory)
+* Then, click "file upload" and select the file you wish to add
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_074.png]]
+
+* The file should now be available, either embedded in the text or as downloadable file
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_075.png]]
+
+* This video can then be opened and viewed by participants
+
+**3. Embedding with HTML-code**
+* When one, for example, uses videos hosted on other platforms (e.g. Kaltura/Switchdrive), one can't directly embed videos with the link, but it is still possible to embed those videos using HTML code.
+* To do so, create a descriptive text field, and give it a variable name.
+* In the field label, add the following code, and change the red text to fit the needs of your video:
+    * <video controls src="Link/to/video" type="video/format"></video>
+    * Here:
+        * Link/to/video: Source link to the video
+        * video/format: Here, you need to specify the format the video has. For example, use video/mp4 for .mp4 files, video/webm for .webm files, video/mov for .mov files.
+    * The "controls" option enables control buttons for the video (pause, play, mute, etc).
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_076.png]]
+
+* **IMPORTANT:** The used video link should be the source link to your video, which is not necessarily the same link as the webpage on which you can see the video
+    * If you are unsure of the link, or the video does not show up when you enter the webpage link, you can try to discover the source link with the following steps:
+        * First, right click on the video, and select "Inspect" or "Inspect element":
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_077.png]]
+        * Next, look through the source code for the section where you find the video source, and copy the weblink listed there, this is the source link for your video:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_078.png]]
+* Now, your video should be embedded on the page, and can be watched by survey participants. Note that this may only be visible in the online survey, not the designer of the survey.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_079.png]]
+
+### 2.5.2.14: Begin new section
+* Survey sections allow us to divide parts of survey instruments, for example to display them on different pages.
+* We’ll start by creating a first section. Click the “Add field” button, all the way at the top of the screen, and select “Begin new section”.
+* For this type of field, we can only provide a field label, and no response from the participants is required. 
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_080.png]]
+
+* Then click “save to add this first section to the survey instrument. Note that, because we clicked “add field” at the top of the instrument, the section now also starts at the top:
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_081.png]]
+
+* Any number of sections can be added. You may want to divide the survey by topic, or simply divide more or less equally by question number, to divide longer surveys over multiple pages.
+
+### 2.5.2.15: Dynamic SQL query
+* SQL fields can be used to create relations between different REDCap projects, to create one-to-many or many-to one relations, that would not be possible within a single REDCap project.
+* Using such queries, we can use results stored in project A to look up results in project B, and store that search.
+* To give an example, say that we have two medical projects, one in which participants are reporting the use of drugs they are taking (Project A), and a second project in which the previously reported side effects of different drugs are stored (Project B).
+* We can then use the SQL query, to use the drugs people are testing in Project A, look for all potential side effects they need to pay attention to in Project B, and store that result of the search again in Project A.
+* Thus we have a convenient way to connect the information of both projects.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_082.png]]
+
+### 2.5.2.16: Matrix of fields
+* In some cases, especially when we have many questions that have the same type of answers, we may wish to use a “matrix of fields”.
+* In essence, a matrix of fields is a collection of multiple choice questions that are listed together, for which all questions can be answered with the same selection of answer.
+* Using such a matrix of fields can save time and effort, both on the project user side, and on the participant side.
+* To make a matrix of fields, click the “Add matrix of fields button” under the “overall rating field”, which opens up a new pop-up window. We are first prompted to provide a “Matrix header text”. This text is an optional overall description or question that can be  given to the users to explain the question to them.
+* Next, we can add matrix rows, which are the individual fields/questions that we want to ask within our matrix. Just like with individual fields, we have to provide a field label and variable name for each of the questions.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_083.png]]
+
+* Note that we can only create matrix of fields using either [2.5.2.6: Multiple choice - Radio buttons (single answer)](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2526-multiple-choice---radio-buttons-single-answer) or [2.5.2.7: Checkboxes (multiple answers)](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2527-checkboxes-multiple-asnwers) fields.
+[[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_084.png]]
+
+### 2.5.2.17: Exercise 05: Making a medical questionnaire (4) - Adding additional field types
+* Now that you've learned about the different field types, let's expand the medical questionnaire with some new fields. In this exercise, you'll adapt the medical questionnaire by expanding the doctors visit form, and creating a new form, called "Health assessment form".
+* To start the exercise, you can either 1) adapt exercise 04, 2) Make a copy of exercise 04 and adapt this copy (in case you want to keep a copy of each exercise, or 3) find the model solution of exercise 4 ([2.5.2.2.1: Exercise 04](https://confluence.zhaw.ch/display/REDCAP/2.5.2.2.1%3A+Exercise+04%3A+Making+a+medical+questionnaire+%282%29+-+field+validation)), load this xml file into REDCap, and adapt the model solution.
+* To solve the exercise, adapt the project with the following steps:
+    * Navigate to the "Doctor visit form".
+        * First we want to record the description of the symptoms by the patient. To record such unstructured text, we can create a new "Notes box" field. Give the field the name "visit_description_symptoms", and under the field label, write "In the patient's own words, what are the experienced symptoms?".
+        * Next, we may want to include a more quantitative/formalized description of the different possible symptoms, according to severity. To do so, create a matrix of fields, with only single answers (radio buttons) possible. Under the choices, add "No symptoms", "Light severity", "Intermediate severity", "High severity", and "Extremely high severity". Unde the "field labels", add "Nausea", Headache", "Stomach ache", "Soreness of muscles", "Stiffness of muscles", and "Fever. As the corresponding ffield/variable names, add visit_nausea, visit_headache, visit_stomach_ache, visit_musche_sore, visit_muscle_stiff, and visit_fever. Name the whole matrix "visit_symptom_severity", and under the Matrix header, write: "Evaluate the severity of the following symptoms:".
+        * Next, we may want to add a field where the doctor can indicate which medicine will be prescribed to treat the patient. Create a multiple choice field (single answer/radio buttons), called "visit_prescr_medicine", with the field label "What medicine is prescribed to treat the patient?". Under the choices, add "Paracetamol", "Dafalgan", "Immodium", "Motilium", and "Other"
+        * Next, we may want to record the prescribed dosage of the medication. Create a new short text box field, name it "visit_medicine_dosage", and indicate as field label "Provide the dosage of the active component of the medicine. Under validation, select number, and indicate "1" as the minimum value, as the dosage is expected to be strictly positive. Finally, under "Field note", you can provide information of the dosage unit, so write here "[mg]".
+        * We also may want to indicate the frequency that the medication is taken. Create another short text box, name it "visit_medication_frequency", and write "Provide the frequency of medication useage" in the field label. Under validation, select "Integer", and add 1 as the minimum. We again here want to provide information about the unit, so under "Field note", add "[Doses/week]".
+        * This form has two main sections, a section where the health is assessed, and a section discussing medication. We may way to make this separation clear. To do so, create a "Begin new section" field between the matrix of fields, asking about the symptoms, and the question about the prescribed medicine. Under field label, write "Information about prescribed treatment.".
+    * Next navigate back to the list of instruments, and create a new instrument with the name "Health assessment form". Then navigate to this instrument to edit it. In this instrument, we'll evaluate how well the patient is responding to the treatment.
+        * First create a new slider field, to inquire how the patient is feeling overall. Name the field "health_overall", and under the field label, write "Evaluate how healthy you are feeling, with 10 indicating best possible health, and 0 indicating worst possible health.". Limit the slider in values from 1 to 10, and add "Worst possible health" and Best possible health" to the left and right label respectively.
+        * Then, let's ask if the patient feels that the medicine is helping them. Create a Yes/No field, name it "health_medicine_effect" and under field label, write "Do you feel the medicine is helping to improve your health?"
+        * Finally, let's create a field to ask if the patient is experiencing side effects. To do so, create a multiple choice field (with checkboxes/multiple answers, as patients may be experiencing multiple side effects). Name the field "health_side_effects", and under field label write "Do you experience one or more of the following side effects?". Add the following options under Choices: "Dizziness", "Light-headedness", "Distracted", "Strong thirst", and "Moodiness"
