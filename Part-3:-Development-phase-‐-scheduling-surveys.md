@@ -186,7 +186,7 @@
 * These links can simply be sent out to participants by email or other communication methods.
 * This method does however only work if either a) there are no follow-up survey instruments that need to be filled out at a later point; all instruments can be filled out sequentially or b) if participants are asked for a contact email address that will be stored in the dataset.
 
-#3.5: Finalizing the scheduling
+# 3.5: Finalizing the scheduling
 * Now we are finished with scheduling the survey invitations. On our “Project setup” page, we can indicate that we have completed this step, by clicking the “I’m done” button next to “Define your events and designate instruments to them”:
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_033.png]]
 
