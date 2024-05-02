@@ -2,6 +2,16 @@
 * Here, we'll cover some other more advanced functionality. You can skip those materials and move straight on to Part 8, if you're not interested in those advanced functions.
 * They may however be handy to manage for example multi language management of surveys, or specific external modules that you want to use for your survey.
 
+### Table of Content
+* [Part 7: Other functionality](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality)
+    * [7.1: Multi-language management](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#71-multi-language-management)
+    * [7.2: Ensure anonymity and have prizes](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#72-ensure-anonymity-and-have-prizes)
+    * [7.3: Survey Queues: connect multiple instruments](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#73-survey-queues-connect-multiple-instruments)
+    * [7.4: Stop actions / ask for consent first](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#74-stop-actions--ask-for-consent-first)
+    * [7.5: Layout](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#75-layout)
+        * [7.5.1: Show a progress bar in a survey with multiple pages](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#751-show-a-progress-bar-in-a-survey-with-multiple-pages)
+    * [7.6 External modules](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#76-external-modules)
+
 # 7.1: Multi-language management
 * To provide surveys in additional languages, REDCap has a built-in multi-language functionality.
 * Using this functionality, you can translate your survey in additional languages, and activate them, so survey participants can choose which language to use.
