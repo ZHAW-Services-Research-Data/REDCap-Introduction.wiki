@@ -7,6 +7,14 @@
     * Data collection with the REDCap app
 * We'll discuss each of those methods in detail in this part of the training material.
 
+### Table of Content
+* [Part 4: Development phase ‐ entering data and project testing](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-4:-Development-phase-%E2%80%90-entering-data-and-project-testing)
+    * [4.1: Data entry via csv files](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-4:-Development-phase-%E2%80%90-entering-data-and-project-testing#41-data-entry-via-csv-files)
+    * [4.2: Data entry via xml files](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-4:-Development-phase-%E2%80%90-entering-data-and-project-testing#42-data-entry-via-xml-files)
+    * [4.3: Manual data entry](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-4:-Development-phase-%E2%80%90-entering-data-and-project-testing#43-manual-data-entry)
+    * [4.4: Sending out participant invitations](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-4:-Development-phase-%E2%80%90-entering-data-and-project-testing#44-sending-out-participant-invitations)
+    * [4.5: Testing adding data, and moving to production phase](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-4:-Development-phase-%E2%80%90-entering-data-and-project-testing#45-testing-adding-data-and-moving-to-production-phase)
+
 # 4.1: Data entry via csv files
 * When creating REDCap projects to store or complete existing data, the most efficient way to enter that data is to use the “Data import tool”.
 * This tool can be accessed by clicking on the link on the left side of the screen, under “Applications”:
