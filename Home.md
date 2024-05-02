@@ -104,3 +104,5 @@
     * [4.3: Manual data entry](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-4:-Development-phase-%E2%80%90-entering-data-and-project-testing#43-manual-data-entry)
     * [4.4: Sending out participant invitations](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-4:-Development-phase-%E2%80%90-entering-data-and-project-testing#44-sending-out-participant-invitations)
     * [4.5: Testing adding data, and moving to production phase](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-4:-Development-phase-%E2%80%90-entering-data-and-project-testing#45-testing-adding-data-and-moving-to-production-phase)
+* [Part 5: Production phase](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-5:-Production-phase)
+    * [5.1: Moving to the analysis and clean-up phase](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-5:-Production-phase#51-moving-to-the-analysis-and-clean-up-phase)
