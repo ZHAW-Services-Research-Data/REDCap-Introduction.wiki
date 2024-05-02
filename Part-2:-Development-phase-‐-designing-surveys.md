@@ -103,6 +103,7 @@ When using this option, a project will be created with no surveys/instruments pr
 
 ### 2.2.1.1: REDCap page navigation
 * From the page navigation, you can easily navigate to the “My Projects” page, or to the home screen, by clicking on the big “REDCap” icon.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_005.png]]
 
 ### 2.2.1.2: Project home and navigation
@@ -114,6 +115,7 @@ When using this option, a project will be created with no surveys/instruments pr
 ### 2.2.1.3: Data collection
 * In this pane, one can navigate to the panels used for data collection, including the survey distribution tools, that are used to set up manual or automated survey invitations, the record status dashboard, which is used to display data entries, and the add/edit records page, which can be used to input or edit data.
 * These functions will be explained in more detail later, when we get to the point where we start entering data for the project.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_007.png]]
 
 ### 2.2.1.4: Applications
@@ -126,10 +128,12 @@ When using this option, a project will be created with no surveys/instruments pr
 * As a new project typically has no external modules enabled, this pane appears empty.
 * Unless your project has some very specific needs, you probably won't need this function, but we nonetheless explain below, how one can enable the use of external modules.
 * For some external modules that are not yet enabled on the ZHAW REDCap server, you may need to contact an administrator first ([researchdata@zhaw.ch](mailto:researchdata@zhaw.ch))
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_009.png]]
 
 ### 2.2.1.6: Help and information
 * The final pane leads back to the video and FAQ pages that were discussed above, or can be used to contact the REDCap administrators, in case of an issue.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_010.png]]
 
 ### 2.2.1.7: Project home tab
@@ -167,6 +171,7 @@ When using this option, a project will be created with no surveys/instruments pr
 * When a project has been created, we should define the main settings to be used for the project.
 * To do so, navigate back to the "Project setup" tab ([2.2.1.8: Project setup](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2218-project-setup))
 * Here, you can see that the first section covers the main settings that will be used for the project. Three main settings can be adjusted:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_015.png]]
 
 1. **Use surveys in the project:** This setting allows to change whether the project will use surveys (i.e. where external participants will be asked to provide data, through questionnaires), or whether data will be entered only by project users with a REDCap account. 
@@ -287,6 +292,7 @@ When using this option, a project will be created with no surveys/instruments pr
 
 ### 2.5.1.1: Creating fields
 * To create a new field, one can simply press the "Add field" button on the Survey instrument. To do so, navigate first to the online designer, by clicking the "Designer" link:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_029.png]]
 
 * This will take you to a list of the survey instruments. Note that all REDCap projects come with a first survey instrument (Form 1) by default, containing a single identifier field (record_id). For more information, see [2.5.2.1: General field information, and Record ID](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2521-general-field-information-and-record-id)
@@ -305,6 +311,7 @@ Clicking this button will open a pop-up window where we can specify the type of 
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_033.png]]
 
 * Doing so will open a prompt to verify:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_034.png]]
 
 * And after confirming, the field will no longer be present in the survey instrument:
@@ -359,11 +366,13 @@ Clicking this button will open a pop-up window where we can specify the type of 
 ### 2.5.1.7: Enabling a survey instrument as a survey
 * Before we can gather data, and send it out to participants, we need to enable our survey instruments as surveys.
 * To do so, we can simply click the “Enable” button under “Enabled as survey” in the instrument list of the online designer.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_048.png]]
 
 * Until we do so, it will be impossible to send the form to participants, and data can only be entered by project users within REDCap.
 * After we click on the “Enable” button, the survey setting page opens, where we can adjust the settings for this particular instrument form.
 * Let’s walk through all of the settings:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_049.png]]
 
 1. **Survey status:** here, we can switch our status to “survey active”. This will make sure that the survey is available online for participants to fill out
@@ -371,6 +380,7 @@ Clicking this button will open a pop-up window where we can specify the type of 
 1. **Survey instructions:** In this section, we can write a set of instructions that participants will see when they fill out the survey.
 
 * Next, we can change some formatting aspects, adjusting how our participants will see the survey:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_050.png]]
 
 1. **Width of the survey page:** In this setting we can adjust how much of the screen width will be taken up by the survey. Unless there is a specific need to change this (e.g. it is known that the survey will be filled out on a specific device, and one wants to adjust the width based on that screensize), we can leave this on default.
@@ -381,6 +391,7 @@ Clicking this button will open a pop-up window where we can specify the type of 
 
 * Note that below these settings, you can see an example of the survey, that updates with your changes.
 * After this cosmetic changes to the survey instrument, we can make further customizations to the survey and its ease of access. Usually, you can leave most of these settings to the default and they’re only used in specific occasions, but we’ll discuss them all anyway, in case you ever need any of them:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_051.png]]
 
 1. **Question numbering:** Here, we can switch between auto numbered questions, and manually numbered questions. Unless a specific numbering is needed, it is usually recommended to leave the questions auto numbered. This setting can’t be changed if one uses branching logic in the survey
@@ -396,6 +407,7 @@ Clicking this button will open a pop-up window where we can specify the type of 
 1. **Customize the text on the submit buttons:** Here, one can adjust the text on the survey buttons (submit, previous, next).
 
 * Next, we can adjust some of the survey access options, in case we want to limit the accessibility of the survey in certain ways:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_052.png]]
 
 
@@ -406,6 +418,7 @@ Clicking this button will open a pop-up window where we can specify the type of 
 
 
 * Finally, we can adjust some settings related to the termination of the survey. These settings affect what will happen after participants complete a survey, and the auto-termination of the survey (i.e. early termination, if specific conditions are met):
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_053.png]]
 
 1. **Auto continue to next survey:** With this setting, we can enable that participants are brought to a screen where they can fill out the next survey immediately after they have completed the first survey. This can be useful when several survey instruments need to be filled out immediately, and there is no specific condition (i.e. time passed since the first instrument was completed) that needs to be fulfilled, before the next survey instrument should be filled out.
@@ -418,6 +431,7 @@ Clicking this button will open a pop-up window where we can specify the type of 
 1. **Send confirmation email:** With this setting, we can enable a confirmation email to be sent to the participants, upon completion of the project. This setting may be enabled, if we wish to provide participants with extra information when they complete the survey.
 
 * After completing all those settings, click save, and your survey should now be enabled. Note that now, a green shield with a checkmark is displayed under “Enabled as survey”, indicating that the survey is indeed enabled (Figure 81). If we at some point would need to change the survey settings, or take this survey instrument offline again, we can simply click this green shield, or the button saying, “Survey settings”.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_054.png]]
 
 ## 2.5.1.8: Exercise 03: Making a medical questionnaire (1) - basic field and instrument operations
@@ -534,12 +548,14 @@ Clicking this button will open a pop-up window where we can specify the type of 
 * This can help to streamline answers, by avoiding that participants enter the same answer, but slightly different than others.
 * REDCap can efficiently store such data, if you provide a set of distinct possibilities, that the participant can choose from.
 * To do so, go to the box labeled “Choices (one choice per line)”, and add the different possible answers, one per line. For example:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_062.png]]
 
 * Note that after you enter these options, REDCap opens a new pop-up box, informing you that “Raw values for choices were added automatically” (see Figure below), and that numbers have been added to the box where you added the options.
 * This because behind the scenes, REDCap encodes and stores multiple choice answers using numbers, rather than using the full text.
 * This approach is more efficient in terms of memory usage, and allows REDCap to perform actions on the data more quickly.
 * Alternatively, you can add numbering e.g. 0 for the answer "Nein" and 1 for the answer "Ja" manually or even change automatically added raw values for choices.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_063.png]]
 
 * This does not affect user experience much, but **may affect if data is added through upload of CSV files**: in this case, **multiple choice options must also be encoded with the numbers in the CSV file**, for the upload to work. But don’t worry too much about this for now: if one were to upload a CSV file with data, and multiple-choice answers are stored as text rather than numbers, REDCap will warn you about this issue.
