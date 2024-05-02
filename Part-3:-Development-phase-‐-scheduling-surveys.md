@@ -74,6 +74,7 @@
 * Let’s start defining our automated emails as follows:
     * Firstly, on default, the automated invitations are set to not active, meaning that whatever changes you make here, no emails will be sent out. Let’s change this status to active.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_013.png]]
+
     * Next, in step 1, we can define the content of our email. Here, you can choose from which email address (from the list of users for this REDCap project), the emails are sent. Notice how for this project, my email address ([moen@zhaw.ch](mailto:moen@zhaw.ch)) is listed, and any correspondence from the participants side will also be led to this email. Additionally, I’ve included my name to display.
     * Next, we can fill out the email subject, and compose the email body. We can change the email subject to “Patient visit form”.
     * You can then write a message to the doctor. Here, we will demonstrate two previously seen methods:
@@ -81,8 +82,10 @@
         * Similarly, we can refer to a patient ID, to make sure the doctor knows which patient it pertains to.
         * Survey links are included through smart variables "[survey-link]" and "[survey-url]". By default these will open one instance of the survey, meaning that the link can only be used once. In this case however, we want to make sure that the doctor can reuse the same link each time. One can do this by appending the smart variable "[new-instance]"
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_014.png]]
+
     * Next, we can define under what conditions the automatic invitations will be sent out. In our case, we can specify that we want the email sent out, as soon as the participant has filled out their patient information on REDCap. To do so, select “When the following survey has been completed”, and then select “Patient information” instrument from the drop-down list.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_015.png]]
+
     * Note that it is also possible to specify additional conditions, to limit our follow-up to participants that meet specific requirements.
     * Lastly, we need to specify the time conditions for our email to be sent.
     * For example, we can specify to leave some time in between completing the “Patient information form”, and the email to be sent out.
@@ -90,6 +93,7 @@
     * In our case, as the same link should be used multiple times, we could for example set a reminder after a month, so doctors will receive the link once more.
     * Note that we can also specify that the email has to be sent multiple times, under step 4. This would for example be useful if the doctor would need to fill out the form every month. In this case, we could drop the "new-instance" command, and just have a fresh, single-use link be sent every month.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_016.png]]
+
 * After completing these settings, we can save the survey distribution settings. 
 
 * However, with the current settings, the email would be sent out to the patient, instead of to the doctor. To change this, we can specify in the instrument settings that a different email needs to be used, for this survey instrument only!
