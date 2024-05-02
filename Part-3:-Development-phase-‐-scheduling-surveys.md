@@ -80,7 +80,7 @@
     * You can then write a message to the doctor. Here, we will demonstrate two previously seen methods:
         * Piping: if we asked patients to provide the name of their doctor, we can refer to it in the email using the "[doctor-name]" command. This will look for the name of the doctor for each patient, and insert it in the email. 
         * Similarly, we can refer to a patient ID, to make sure the doctor knows which patient it pertains to.
-        * Survey links are included through smart variables "[survey-link]" and "[survey-url]". By default these will open one instance of the survey, meaning that the link can only be used once. In this case however, we want to make sure that the doctor can reuse the same link each time. One can do this by appending the smart variable "[new-instance]"
+        * Survey links are included through smart variables "[survey-link]" and "[survey-url]". By default these will open one instance of the survey, meaning that the link can only be used once. In this case however, we want to make sure that the doctor can reuse the same link each time. One can do this by appending the smart variable "[new-instance]".
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_014.png]]
 
     * Next, we can define under what conditions the automatic invitations will be sent out. In our case, we can specify that we want the email sent out, as soon as the participant has filled out their patient information on REDCap. To do so, select “When the following survey has been completed”, and then select “Patient information” instrument from the drop-down list.
