@@ -125,35 +125,44 @@
 * Instead, REDCap produces a csv file containing the data from the selected instruments, and generates code for the relevant statistical software, to import the data into that software.
 * I will demonstrate this process here for our movie survey example, using the R statistical software (as this is the software I typically use for statistical analyses and I have installed on my computer. But the process should be equivalent for all other softwares).
 * First, navigate back to the “My Reports and Exports” tab. Here, we have an option “Export data”, that we will use for the “All data” report:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_013.png]]
 
 * This will open a pop-up window, where we can select the relevant output.
 * I will choose “R statistical software”, but feel free to pick any other choice, if it better aligns with your typical analysis method.
 * Note that we also have some options such as whether to remove identifier fields, remove unvalidated text, or adjust the settings of the csv file (e.g. delimiter):
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_014.png]]
 
 * This will generate both the csv file, and the code to read the data into R. We can download both to the same folder to do our analysis:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_015.png]]
 
 * If we then run this code, it will read in our data into R, and format it for use.
 * Note however, that because REDCap does not repeat data for our “Participant information form” in the data for the “Gather movie info” events, there are a lot of empty values in the data, and the information about the participants is displayed on different rows than the information on the movie reviews.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_016.png]]
 
 * Therefore, in a case like our study, where some elements are repeating, it may be more efficient to export the data of the different events separately, and then concatenating the data in your software of choice.
 * For example, we can use the B) “selected instruments and or events” report, to separately export the data for the participants:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_017.png]]
 
 * Then, repeat for the “Gather movie info” events:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_018.png]]
 
 * We then can read both files into our statistical software (R for me), and then use a function to add the participant info to the movie info. In R, this would be the “right_join” function in the dplyr package:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_019.png]]
 
 * Now, our dataset contains the four entries, one for each of the movie reviews, supplemented with all info on the participant:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_020.png]]
 
 ## 6.3.2: Exporting the whole project
 * Finally, we can also export the whole project, either as a PDF file, as an XML file, or download a zip file of all uploaded objects:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_021.png]]
 
 * These functions are not so useful for data analysis, but can have some uses in other cases:
@@ -173,26 +182,32 @@
 
 ## 6.4.1: API rights management
 * In order to assign user rights for API functionality, first navigate to the “User Rights” page on the left of the screen, under the “Applications section: 
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_022.png]]
 
 * From here, under the rights for the users, you’ll see an API option. This is disabled by default, even for the person who created the project:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_023.png]]
 
 * To enable the rights, click on a person and then “Edit user rights”.
 * There you’ll notice that a user can be given API rights both for import and export. For our example, I’ll assign rights for both options to the user.
 * Then, we can save the changes to have them take effect.
 * After doing so, the user still needs to request an API token to be able to use this functionality:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_024.png]]
 
 ## 6.4.2: Requesting API-tokens
 * API tokens can be requested by navigating to the “API” page, by clicking that link with the same name under the “Applications” section on the left side of the screen:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_025.png]]
 
 * From here, we are taken to a page where we can request the API tokens for the users. Click the “Create new API token” button:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_026.png]]
 
 * This will generate a request for an API token, that needs to be validated at ZHAW Services Forschungsdaten, before you can use it.
 * After it has been validated, you will see a screen where you can copy your API token from, and use it to access the project with external applications:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_027.png]]
 
 * **IMPORTANT: Treat this token with confidentiality and care! With it, others may be able to access your project. Thus never share this token and don’t use it in publicly available code!**
