@@ -75,17 +75,21 @@
 ## 3.2.3: Setting automated invitations
 * After setting up the repeated instruments, we can set up that both the doctors and the patients receive an invitation to fill out the survey for the visits.
 * To do so, we need to return to the “Online designer” page. Note that on this page, there is an option called “+ Automated invitations”, which is currently not activated for any of our instruments:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_010.png]]
 
 * Let's set up the automated invitations, so that doctors receive an email, after a patient registers, where they can fill out a form whenever the patient comes in for a consultation.
 * To do so, click the "+Automated invitations" button for the "Doctor form visit". This will give a small prompt, asking to set up the invitations for the "Gather visit info" Event
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_011.png]]
 
 * This will then open a pop-up window where you can set up the settings for the automated invitations:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_012.png]]
 
 * Let’s start defining our automated emails as follows:
     * Firstly, on default, the automated invitations are set to not active, meaning that whatever changes you make here, no emails will be sent out. Let’s change this status to active.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_013.png]]
 
     * Next, in step 1, we can define the content of our email. Here, you can choose from which email address (from the list of users for this REDCap project), the emails are sent. Notice how for this project, my email address ([moen@zhaw.ch](mailto:moen@zhaw.ch)) is listed, and any correspondence from the participants side will also be led to this email. Additionally, I’ve included my name to display.
@@ -94,9 +98,11 @@
         * Piping: if we asked patients to provide the name of their doctor, we can refer to it in the email using the "[doctor-name]" command. This will look for the name of the doctor for each patient, and insert it in the email. 
         * Similarly, we can refer to a patient ID, to make sure the doctor knows which patient it pertains to.
         * Survey links are included through smart variables "[survey-link]" and "[survey-url]". By default these will open one instance of the survey, meaning that the link can only be used once. In this case however, we want to make sure that the doctor can reuse the same link each time. One can do this by appending the smart variable "[new-instance]".
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_014.png]]
 
     * Next, we can define under what conditions the automatic invitations will be sent out. In our case, we can specify that we want the email sent out, as soon as the participant has filled out their patient information on REDCap. To do so, select “When the following survey has been completed”, and then select “Patient information” instrument from the drop-down list.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_015.png]]
 
     * Note that it is also possible to specify additional conditions, to limit our follow-up to participants that meet specific requirements.
@@ -105,18 +111,22 @@
     * We can also specify a reminder to be sent out, either if a certain time has passed, or if the participant has not responded after a certain amount of time.
     * In our case, as the same link should be used multiple times, we could for example set a reminder after a month, so doctors will receive the link once more.
     * Note that we can also specify that the email has to be sent multiple times, under step 4. This would for example be useful if the doctor would need to fill out the form every month. In this case, we could drop the "new-instance" command, and just have a fresh, single-use link be sent every month.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_016.png]]
 
 * After completing these settings, we can save the survey distribution settings. 
 
 * However, with the current settings, the email would be sent out to the patient, instead of to the doctor. To change this, we can specify in the instrument settings that a different email needs to be used, for this survey instrument only!
 * To change this, return to the "Survey settings" for the Doctor visit form:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_017.png]]
 
 * Here, if we asked patients to provide the email of their doctor, we can use this information to send the email to the doctor instead of to the patient:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_018.png]]
 
 * There, we can refer to the field that patients had to fill out with the email address. Note that this function only works if **email validation has been used for that field**.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_019.png]]
 * After updating this setting, the email with the invitations should be led to the doctor instead.
 
@@ -136,9 +146,11 @@
 ## 3.2.5: Survey distribution tools - creating an email to invite participants to fill out the participant information form
 * We have now set up the settings, so that automated invitations are sent out to collect information on patient consultations to the doctor after patient information has been gathered. We should, however, still need to set up that the initial email is sent out to invite patients to the survey.
 * We can do so by navigating to the project home screen, and there in the left bar, under “Data collection”, click “Survey distribution tools”:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_023.png]]
 
 * This will lead to a new page, where you can adjust settings related to the distribution of the survey:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_024.png]]
 
 * This page features three tabs:
@@ -147,14 +159,17 @@
     * Survey invitation log: This tab allows REDCap users to look up both scheduled and already sent invitation emails. Therefore, it provides a good way to check if both the planned emails are listed as expected, and if participants have received their emails when they should have or not.
 
 * To create an automated invitation to ask participants to fill out the “Participant information form”, first navigate to the “Participant list”:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_025.png]]
 
 * From this tab, we can add email-addresses for participants. To do so, click the "Add participants" button:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_026.png]]
 
 * By adding participants this way, they will receive the invitation to participate in the survey, and the follow-up emails for other survey instruments, but their email-addresses are not stored directly in the dataset, helping to protect their anonymity.
 * Next, click on “Compose Survey Invitations”, which should open up a new pop-up window.
 * From this page, we can compose the email that has to be sent to the participants, and send it out to participants, after the participant list has been gathered.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_027.png]]
 
 * Note that one can send the emails in batches, by adding a set of email-addresses, sending the invitation, and then repeating.
@@ -166,22 +181,27 @@
 * While the automated email system is a very powerful system to send automated emails to invite participants, this system also has limitations.
 * Especially for longitudinal data, when we want to repeat the same instrument several times over time, or if we want to customize the survey timing for different participants, using the scheduler can be more efficient.
 * To use this function, navigate to the "Scheduling" page under "Data collection":
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_028.png]]
 
 * From here, we can generate a unique schedule for each of the participants, by selecting the ID for the participant/record, and create a schedule:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_029.png]]
 
 * Here, we can define a scheduling date for each of the events.
 * After generating a schedule for a record/participant, we can see both events in the "View or edit record" tab:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_030.png]]
 
 * Or in the calendar:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_031.png]]
 
 * Note that although this method is more flexible, it also is more work intensive to set up.
 
 # 3.4: Other distribution methods
 * Aside from these automated emails or the scheduling tool, REDCap has another way that surveys ca be distributed: Public survey links/QR-codes
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_032.png]]
 
 * These links can simply be sent out to participants by email or other communication methods.
@@ -189,7 +209,9 @@
 
 # 3.5: Finalizing the scheduling
 * Now we are finished with scheduling the survey invitations. On our “Project setup” page, we can indicate that we have completed this step, by clicking the “I’m done” button next to “Define your events and designate instruments to them”:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_033.png]]
 
 * Additionally, we also completed making the changes to the modules we’ll need, so we can mark this section as complete as well:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_034.png]]
