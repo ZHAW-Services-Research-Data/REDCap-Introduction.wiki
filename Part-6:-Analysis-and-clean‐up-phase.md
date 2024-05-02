@@ -7,6 +7,7 @@
 * Lastly, REDCap also has a method to directly access data with external applications, using the API function.
 * We’ll walk through each of those methods in detail below, and demonstrate some examples using our movie survey example.
 * To start the process of exporting data, navigate to the “Data Exports, Reports, and Stats” page, by clicking the link on the left side of the page, under “Applications”:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_000.png]]
 
 # 6.1: Creating reports
