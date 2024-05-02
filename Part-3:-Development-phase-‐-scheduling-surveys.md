@@ -5,6 +5,18 @@
 * REDCap has two main ways to do so, either via defined events, or via automated email invitations.
 * We’ll walk through both methods, but before we do so, let’s adjust two settings that we’ll need for the scheduling of surveys: the use of repeated instruments, and enabling the scheduling module.
 
+### Table of Content
+* [Part 3: Development phase ‐ scheduling surveys](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys)
+    * [3.1: Updating settings - repeated instruments and scheduling](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys#31-updating-settings---repeated-instruments-and-scheduling)
+    * [3.2: Approach 1: Using automated email scheduling](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys#32-approach-1-using-automated-email-scheduling)
+        * [3.2.1: Defining events](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys#321-defining-events)
+        * [3.2.2: Repeating instruments](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys#322-repeating-instruments)
+        * [3.2.3: Setting automated invitations](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys#323-setting-automated-invitations)
+        * [3.2.4: Setting up automated invitations (2)](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys#324-setting-up-automated-invitations-2)
+        * [3.2.5: Survey distribution tools - creating an email to invite participants to fill out the participant information form](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys#325-survey-distribution-tools---creating-an-email-to-invite-participants-to-fill-out-the-participant-information-form)
+    * [3.3: Approach 2: using events and calendar scheduling](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys#33-approach-2-using-events-and-calendar-scheduling)
+    * [3.4: Other distribution methods](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys#34-other-distribution-methods)
+
 # 3.1: Updating settings - repeated instruments and scheduling
 * Before we can use repeated instrument, or use the scheduling functionality in REDCap, we need to enable those options for a project.
 * To enable both settings, navigate to the “Project setup” tab, and scroll down to “optional”. Here, we can enable both settings.
