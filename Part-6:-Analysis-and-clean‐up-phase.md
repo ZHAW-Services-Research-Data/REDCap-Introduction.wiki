@@ -13,6 +13,7 @@
         * [6.4.1: API rights management](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-6:-Analysis-and-clean%E2%80%90up-phase#641-api-rights-management)
         * [6.4.2: Requesting API-tokens](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-6:-Analysis-and-clean%E2%80%90up-phase#642-requesting-api-tokens)
 
+
 * Congratulations, you have collected all the data you need for this project, and are soon ready to start analyzing your data.
 * In this part, we’ll discuss the different ways that you can clean, summarize, and export your data using the REDCap built-in functions.
 * From this point on, you can statistically analyze your data using a suite of statistical software (R, Python, Matlab, SAS, Stata, SPSS).
