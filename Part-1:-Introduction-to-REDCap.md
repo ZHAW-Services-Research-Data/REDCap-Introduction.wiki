@@ -79,7 +79,7 @@ REDCap allows a fine granular definition of user access rights. When adding a pe
 * Two factor authentication should now be active on your profile:
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_003.png]]
 
-## 1.2.3: Create a REDCap account:
+## 1.2.3: Create a REDCap account
 * Navigate back to https://redcap.zhaw.ch/, and login using your Edu-ID account.
 * After logging in for the first time, you will be taken to a page, where you can enter your personal details (name, email, phone, etc).
     * After filling out these details, you should receive a verification to email to verify your email and activate your account. Use the link, activate your account, which should take you back to the REDCap login page.
@@ -130,7 +130,7 @@ Note that it is possible to organize projects that belong together according to 
     1. Use a template: This last option can be chosen if you want to use one of the available REDCap templates on the ZHAW REDCap server.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_011.png]]
 
-**Exercise: Make a REDCap project:**
+### 1.3.2.1: Exercise 01: Make a REDCap project
 * In this exercise, you should make a new project, and call it "Exercise 01: making a project"
 * Classify the project as "Practice/Just for fun"
 * Assign the project to a folder where you will save any future exercises. Note that you first may need to create a folder to do so
@@ -139,7 +139,7 @@ Note that it is possible to organize projects that belong together according to 
 * Finally, find the project in the "My projects" page
 * To see the solution to the exercise, you can view the next section:
 
-### 1.3.2.1: Exercise 01: solution
+**solution**
 * First make a folder where you can store your new project.
     * To do so, navigate to "My Projects", and click on "Organize".
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_012.png]]
