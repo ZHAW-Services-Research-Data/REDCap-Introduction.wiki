@@ -32,13 +32,13 @@
 **Case 1: Pseudo-anonymization is sufficient**
 
 * In case that pseudo-anonymization is sufficient for your survey, you can create two instruments in one REDCap project, one containing the survey, followed by an instrument to collect the contact data for the prizes. Be aware that the answers of both instruments will belong to the same record_id.
-* If you first collect informed consent as described in [7.4: Stop Actions / Ask for consent first]() you probably don't want to invite people to the prices if they are not participating in the survey. In that case, you CANNOT link two instruments together, because the stop action will take you to the next survey, and not to the end.
+* If you first collect informed consent as described in [7.4: Stop Actions / Ask for consent first](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#74-stop-actions--ask-for-consent-first) you probably don't want to invite people to the prices if they are not participating in the survey. In that case, you CANNOT link two instruments together, because the stop action will take you to the next survey, and not to the end.
 * You can always use the approach of case 2.
 
 **Case 2: You need full anonymization**
 
 * In that case, you need to create two REDCap projects. One project will contain your survey, and the other project will contain the prizes. Modify the end of survey text of the first project to display the link to start the second survey.
-* In case of asking for consent, use the stop-field method of [7.4: Stop Actions / Ask for consent first]() to provide the link only to the persons that agreed to survey participation.
+* In case of asking for consent, use the stop-field method of [7.4: Stop Actions / Ask for consent first](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#74-stop-actions--ask-for-consent-first) to provide the link only to the persons that agreed to survey participation.
 * Be aware that depending on the number of participants, it can be possible to connect the answers of both surveys based on record_id or timestamps. The access to the data of prizes should be very limited.
 
 # 7.3: Survey Queues: connect multiple instruments
