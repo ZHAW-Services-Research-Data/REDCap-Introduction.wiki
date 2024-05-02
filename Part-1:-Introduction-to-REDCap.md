@@ -132,6 +132,7 @@ Note that it is possible to organize projects that belong together according to 
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_006.png]]
 
 * For example, one can create a new folder “Practice”, to which one then can assign projects. To do so, I enter the name “Practice” under step 1, and press “Add”.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_007.png]]
 
 * This will open a new pop-up box, in which one can confirm the name, and change the text colour/background colour of the project
@@ -151,6 +152,7 @@ Note that it is possible to organize projects that belong together according to 
     1. Empty Project (blank slate): Select this option if you are designing a project from scratch, designing the survey entirely from the beginning.
     1. Upload a REDCap project XML file: This option can be selected if you are using another project as the basis for your new survey. In this case, one can upload the xml file to import the structure of the old project, and adapt the new project from the old project structure.
     1. Use a template: This last option can be chosen if you want to use one of the available REDCap templates on the ZHAW REDCap server.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_011.png]]
 
 ### 1.3.2.1: Exercise 01: Make a REDCap project
@@ -172,6 +174,7 @@ Note that it is possible to organize projects that belong together according to 
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_014.png]]
 * Next, you can create a new project by clicking the "New project" button 
     * Note how the Project title, Project purpose, Project folder, and Project creation options have been filled out in the image below.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_015.png]]
 * After creating the project, it should now be visible under "My projects".
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_016.png]]
@@ -186,6 +189,7 @@ On the help and FAQ page, REDCap users can find a list of questions with answers
 * Applications
 * Making Production Changes
 * Optional Modules and Services
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_017.png]]
 
 One can also use the keyword search to find specific topics. For example, if I have questions related to using Branching logic (discussed later in the training), I can search for “Branching logic”, and go to the “Data Collection Instrument Design”, to find questions related to using branching logic during the design of surveys.
@@ -193,6 +197,7 @@ One can also use the keyword search to find specific topics. For example, if I h
 
 ## 1.3.4: Training Videos
 On this page, one can find a series of shorter (few minutes) to longer (approx. half an hour) videos related to different topics on the use of REDCap. These videos provide a good introduction to the use of REDCap, as well as a good way to refresh one’s knowledge on specific topics.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_019.png]]
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_020.png]]
 
