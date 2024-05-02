@@ -127,3 +127,4 @@
     * [7.5: Layout](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#75-layout)
         * [7.5.1: Show a progress bar in a survey with multiple pages](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#751-show-a-progress-bar-in-a-survey-with-multiple-pages)
     * [7.6 External modules](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-7:-Other-functionality#76-external-modules)
+* [Part 8: Completing a project](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-8:-Completing-a-project)
