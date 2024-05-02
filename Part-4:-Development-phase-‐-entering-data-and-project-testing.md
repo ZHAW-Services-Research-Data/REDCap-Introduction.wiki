@@ -50,45 +50,55 @@
 * The researchers can then enter all relevant metadata, and attach the images to the project, as to store all data in a structured way, and facilitate future analysis of the data.
 * We’ll demonstrate the manual data entry here.
     * First, to view our current data entries, we can navigate to the “Record status dashboard”, listed under the “Data Collection” panel on the left side of the page:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_004.png]]
 
     * Note that currently, no data is listed, as we haven’t actually entered any data yet.
     * On the Record Status Dashboard we can see that our two events are listed, and that both the “Movie information form” and “Movie evaluation form” are listed under the “Gather movie info” event.
     * Note that records can have a different status, from incomplete (no data; grey), incomplete (data missing; red), to unverified (orange) and complete (green).
     * Note also that users can mark data as complete, even if some required data is missing.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_005.png]]
 
     * To enter our first data, we can either press the “+ add new record” button directly on the Record status dashboard, or press the “add/edit record” button on the left of the screen, under the “Data collection” section.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_006.png]]
 
     * This opens a new window, where we can start adding the first record. 
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_007.png]]
 
 
     * Here, we can select each instrument to add. Let’s start by filling out the Participant form. Click on the grey circle, to start filling in the data.
     * This brings you again to a new page, where we can fill out all the fields. Here, I filled it out with some info, and marked the record as “complete.
     * Note that now when I save and close the form, the instrument is marked as “complete”, indicated by the green circle on the image.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_008.png]]
 
     * We can then continue to also fill out the other forms in the same way:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_009.png]]
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_010.png]]
 
     * Finally, we add the movie review, and also mark this record as complete.
     * Note that now, all three forms are marked as completed.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_011.png]]
 
     * Note also that because our “Gather movie info” is a repeating event, we can add an instance, by pressing the “+ Add new” button. 
     * So next, let’s add a second instance of the “Gather movie info” event.
     * See how this creates another row where we can fill out both the “Movie information” and Movie evaluation” forms.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_012.png]]
 
         * After we fill out both forms with some new information, let’s mark them now respectively as “incomplete” and “unverified”.
         * As you’ll notice, the colours of the new instances of these forms now indicate the different status:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_013.png]]
 
         * Note that at any time we can change or edit these records from the record status dashboard.
         * Also note that now on the dashboard, a blue dot is listed for the two surveys in the “Gather movie info” event, as we have multiple records, but with different statuses:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_014.png]]
 
 # 4.4: Sending out participant invitations
@@ -96,28 +106,35 @@
 * To do so, navigate to “Survey distribution tools” --> “Participant list”, and then click “+ add participants”.
 * Here, we can add email addresses to invite participants.
 * I will add my own email address ([moen@zhaw.ch](mailto:moen@zhaw.ch)), and press the “add participants” button
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_015.png]]
 
 * Next, click the “Compose Survey invitations” button, and press “send invitations”. This will send the invitations to all newly added participants, that have not yet received their invitation:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_016.png]]
 
 * As you can see, I have now received an email inviting me to participate in the survey.
 * I can use the links in this email to fill out the “Participant information” form
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_017.png]]
 
 * This opens the form, now in fully formatted form. I can fill out the form, and submit the data.
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_018.png]]
 
 * Note that, as soon as I submit the form, I will receive a new email, now inviting me to fill out the movie survey.
 * Note also that, contrary to the first email, I can use this link multiple times, and each time it will start a new instance of the “Movie information form”, whereas for the first email, it will now guide it to the thank you page, rather than to a new “Participant information form”.
 * This is because the movie information form is a repeated instrument, contrary to the participant information, and we adapted our link for the movie information form to open a new instance each time (see [3.2: Approach 1: Using automated email scheduling](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-3:-Development-phase-%E2%80%90-scheduling-surveys#32-approach-1-using-automated-email-scheduling)).
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_019.png]]
 
 * We can fill out this second form, and as soon as we do so, we will receive an email to also provide our evaluation:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_020.png]]
 
 * Let’s also fill out this form. After we do so, we can see on the record status dashboard, that we have now a second record, with each form filled out once.
 * Note that if participants fill out a form in this way, it will be marked as complete by default:
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_4/Image_021.png]]
 
 # 4.5: Testing adding data, and moving to production phase
