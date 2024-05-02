@@ -136,6 +136,7 @@ Note that it is possible to organize projects that belong together according to 
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_007.png]]
 
 * This will open a new pop-up box, in which one can confirm the name, and change the text colour/background colour of the project
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_1/Image_008.png]]
 
 * Now, the new folder will appear in the list of folders. One can then assign projects to this new folder, by selecting the folder “Practice” under step 2, and marking  projects with a checkmark, to include them in this folder. 
