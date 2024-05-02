@@ -1,4 +1,26 @@
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/0_Home/00_redcap-logo-medium.png]]
 * REDCap stands for Research Electronic Data Capture and is a secure web application for building and managing online surveys and databases. Without any coding knowledge, you can create intuitive web forms that allow logged-in users to enter new data in a safe way. You can transform such web forms into surveys by making them public.
 * This introduction manual is provided by ZHAW Services Forschungsdaten and is meant as an introduction to REDCap for ZHAW-researchers. It discusses how to set up an account in REDCap, how to set up and manage a project, how to design survey instruments, how to use longitudinal data and repeated instruments, the use of the multi-language management plugin, the export and import of data, and the use of the API tool. Accompanying exercises for REDCap, to get some practical experience with the software, are included at regular intervals. These exercises will ask you to make or adapt REDCap projects. The solutions to these exercises are included on the same page, allowing you to check your own work. For further information, or requests for getting hands on training or support, contact ZHAW Services Forschungsdaten at [researchdata@zhaw.ch](mailto:researchdata@zhaw.ch). For questions or comments about the course material, contact either ZHAW Services Forschungsdaten at [researchdata@zhaw.ch](mailto:researchdata@zhaw.ch) or Felix Moerman at [moen@zhaw.ch](mailto:moen@zhaw.ch).
+
 ### Table of Content
+* [Part 1: Introduction to REDCap](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap)
+    * [1.1: Read before starting](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#11-read-before-starting)
+        * [1.1.1: About REDCap](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#111-about-redcap)
+        * [1.1.2: Main Features](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#112-main-features)
+        * [1.1.3: REDCap principles](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#113-redcap-principles)
+            * [1.1.3.1: Projects](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#1131-projects)
+            * [1.1.3.2: Users](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#1132-users)
+        * [1.1.4: Recommended Training Materials](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#114-recommended-training-materials)
+    * [1.2: Get an account and log in](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#12-get-an-account-and-log-in)
+        * [1.2.1: Setting up your Edu-ID account](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#121-setting-up-your-edu-id-account)
+        * [1.2.2: Activating two-factor authentication](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#122-activating-two-factor-authentication)
+        * [1.2.3: Create a REDCap account](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#123-create-a-redcap-account)
+    * [1.3: Overview of the REDCap website and pages](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#13-overview-of-the-redcap-website-and-pages)
+        * [1.3.1: My Projects](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#131-my-projects)
+            * [1.3.1.1: Organizing projects in folders/categories](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#1311-organizing-projects-in-folderscategories)
+        * [1.3.2: New project](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#132-new-project)
+            * [1.3.2.1: Exercise 01: Make a REDCap project](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#1321-exercise-01-make-a-redcap-project)
+        * [1.3.3: Help and FAQ](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#133-help-and-faq)
+        * [1.3.4: Training Videos](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#134-training-videos)
+        * [1.3.5: Profile](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#135-profile)
+    * [1.4: Overview of project stages](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#14-overview-of-project-stages)
