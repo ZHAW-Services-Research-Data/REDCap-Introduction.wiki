@@ -1,5 +1,28 @@
 In this first section, we will introduce users to the principles of REDCap, give an overview of the REDCap website structures and features, and introduce how to create and manage REDCap projects.
 
+### Table of Content
+* [Part 1: Introduction to REDCap](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap)
+    * [1.1: Read before starting](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#11-read-before-starting)
+        * [1.1.1: About REDCap](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#111-about-redcap)
+        * [1.1.2: Main Features](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#112-main-features)
+        * [1.1.3: REDCap principles](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#113-redcap-principles)
+            * [1.1.3.1: Projects](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#1131-projects)
+            * [1.1.3.2: Users](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#1132-users)
+        * [1.1.4: Recommended Training Materials](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#114-recommended-training-materials)
+    * [1.2: Get an account and log in](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#12-get-an-account-and-log-in)
+        * [1.2.1: Setting up your Edu-ID account](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#121-setting-up-your-edu-id-account)
+        * [1.2.2: Activating two-factor authentication](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#122-activating-two-factor-authentication)
+        * [1.2.3: Create a REDCap account](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#123-create-a-redcap-account)
+    * [1.3: Overview of the REDCap website and pages](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#13-overview-of-the-redcap-website-and-pages)
+        * [1.3.1: My Projects](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#131-my-projects)
+            * [1.3.1.1: Organizing projects in folders/categories](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#1311-organizing-projects-in-folderscategories)
+        * [1.3.2: New project](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#132-new-project)
+            * [1.3.2.1: Exercise 01: Make a REDCap project](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#1321-exercise-01-make-a-redcap-project)
+        * [1.3.3: Help and FAQ](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#133-help-and-faq)
+        * [1.3.4: Training Videos](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#134-training-videos)
+        * [1.3.5: Profile](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#135-profile)
+    * [1.4: Overview of project stages](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#14-overview-of-project-stages)
+
 # 1.1: Read before starting
 ## 1.1.1: About REDCap
 REDCap (Research Electronic Data Capture) is a secure web application, developed by Vanderbilt University, for the design and management of surveys and databases. The software is used by more than 6500 institutions, including more than 80 institutions in Switzerland. REDCap is available for use at no cost for Consortium members (non-profit organizations), such as the ZHAW. The software allows one to design surveys, collect data, process it (i.e. making calculations, summaries), and exporting the output to a suite of formats, including text-based output files (e.g. csv files), and data objects usable directly in statistical software (csv files + Rdata scripts, Stata scripts, SPSS scripts, Tableau scripts, to read in the data and prepare it for statistical analysis).
