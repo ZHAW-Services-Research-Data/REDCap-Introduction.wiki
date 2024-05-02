@@ -23,7 +23,7 @@
     * Let’s start by clicking the “Create New Report” button, to start defining our report:
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_001.png]]
 
-# 6.1.1: Main report settings
+## 6.1.1: Main report settings
 * This will open a new window, in which we can specify all details of our report.
 * Let’s start by filling out the main information of our report.
 * With this report, we’ll get a report of our movie and review data, but let’s for now leave out the details of the individuals. Therefore, let’s name our report “movies report”.
@@ -31,14 +31,14 @@
 * And let’s also provide a brief summary of our report: “This report contains complete entries of movies and reviews, where the movie title is included.”:
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_002.png]]
 
-# 6.1.2: Set report access rights
+## 6.1.2: Set report access rights
 * Next, in step one we want to define which users have access to this report.
 * We can, for example, specify specific users, user roles, or Data Access Groups (DAGs) that can access the report.
 * Additionally, we can assign similar rights to edit the report.
 * Because we only have a single user for the project, it does note make sense to change the settings, but especially in projects with many users or several DAGs, it may be important to assign correct view and edit rights.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_6/Image_003.png]]
 
-# 6.1.3: Add fields to reports
+## 6.1.3: Add fields to reports
 * Next, we want to specify which fields/instruments to export.
 * In our case, we want to select all fields from the movie information and movie evaluation forms.
 * **Note that all forms will contain the record id (in our case participant ID) as a first record, as this is the obligatory ID field of the survey.**
