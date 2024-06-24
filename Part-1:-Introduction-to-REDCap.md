@@ -107,6 +107,8 @@ REDCap allows a fine granular definition of user access rights. When adding a pe
 * After logging in for the first time, you will be taken to a page, where you can enter your personal details (name, email, phone, etc).
     * After filling out these details, you should receive a verification to email to verify your email and activate your account. Use the link, activate your account, which should take you back to the REDCap login page.
 * After registering this way, in the future you should be able to immediately log in using Edu-ID, and be taken to REDCap.
+* ZHAW Employees will automatically be granted the right to create REDCap projects, but note that this process may take a couple of minutes. If after several minutes you still are not able to create projects, please contact the REDCap administrator. 
+* External collaborators do not standard have the permission to create projects on the ZHAW REDCap server. Should you need this right, please contact the REDCap administrator at the ZHAW, along with the contact details of your ZHAW collaborators who are working on the project with you.
 
 # 1.3: Overview of the REDCap website and pages
 Before you start making a first survey or database, we will discuss in this section the structure of the REDCap website, and where you can find all the pages you may need to use. At first when you log in, you will see the REDCap homepage. This page provides a quick overview of REDCap’s functions, as well its different pages you might use. We here briefly list each of those pages, and show the layout of all of those pages, to give you a short explanation on what one can do on each page. For the most important pages, we also provide an overview of how it looks, and discuss the functions in more detail.
