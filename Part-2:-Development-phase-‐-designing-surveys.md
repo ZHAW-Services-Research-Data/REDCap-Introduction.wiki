@@ -69,6 +69,8 @@ In this section of the training material, we'll introduce how to design a REDCap
 To create a new project, one can simply click the "New project" button, and this will lead to the project creation page. We already discussed the different ways to start a project before (i.e. starting a new project from scratch, starting from an XML file, or starting from a template; [1.3.2: New Project](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-1:-Introduction-to-REDCap#132-new-project)). We'll briefly discuss the different options in more detail here.
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_2/Image_000.png]]
 
+Note that ZHAW Employees should automatically be able to create projects (this process can take up to several minutes after registering). If you are not able to create projects, please contact the REDCap administrator. External collaborators do not automatically get the permission to create projects on the ZHAW REDCap server. Should you need this right, please contact the REDCap administrator with the contact details of your ZHAW collaborators for the project included in the message.
+
 ## 2.1.1: Starting a project as an empty project
 When using this option, a project will be created with no surveys/instruments present, except for the obligatory ID field, a field that is present in all REDCap surveys, and serves to identify each unique record in the data.
 
