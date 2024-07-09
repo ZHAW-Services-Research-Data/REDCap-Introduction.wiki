@@ -4,7 +4,7 @@
 * The project will disappear from your project list, but will still be stored on the REDCap server, should you need it still at some point.
 * Although you can’t interact with it, it is always possible to ask one of the REDCap administrators to restore your project, by emailing [researchdata@zhaw.ch](mailto:researchdata@zhaw.ch).
 * To mark a project as complete, navigate to the “other functionality” tab from the project home or setup page.
-* From there, you can click the “Mark project as Completed” button, under “project management” (Figure 203).
+* From there, you can click the “Mark project as Completed” button, under “project management”.
 * This will open a pop-up, asking you to confirm whether to mark the project as complete or not.
 
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_8/Image_000.png]]
