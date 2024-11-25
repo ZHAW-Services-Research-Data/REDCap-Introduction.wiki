@@ -169,6 +169,7 @@
 * By adding participants this way, they will receive the invitation to participate in the survey, and the follow-up emails for other survey instruments, but their email-addresses are not stored directly in the dataset, helping to protect their anonymity.
 * Next, click on “Compose Survey Invitations”, which should open up a new pop-up window.
 * From this page, we can compose the email that has to be sent to the participants, and send it out to participants, after the participant list has been gathered.
+* Note that, to ensure invitations emails arrive correctly, you will need to provide your ZHAW Email address, that is used for your REDCap/Switch account, as the sender email address. Note for example in the example image below the ZHAW email address used.
 
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_3/Image_027.png]]
 
