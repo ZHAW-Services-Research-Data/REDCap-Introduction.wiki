@@ -111,3 +111,8 @@
 * Click on "manage" to see available modules
 * Enable the module that you want. The list of enabled modules will give you the possibility to configure each enabled module. Information on the specific configuration options is given in the description of the  external module.
 * Note that you may need to contact the REDCap administrator to install or activate external modules.
+* By default, one module is enabled for all projects. This module is checked by ZHAW Services Researchdata, whenever a REDCap update is performed. 
+  * This is the simple ontology module, which has been configured to allow users to use field validation to select from a list of all Swiss postal codes.
+* Note that, whenever an update is performed on REDCap, this may interfere with the functioning of external modules, and this may impact the functioning of your project.
+* To ensure the security of the ZHAW REDCap server, performing updates containing security fixes has a high priority, and the updates may be applied, even if it interferes with certain external modules.
+* We therefore suggest, to only use external modules for your project, if it is strictly necessary.
