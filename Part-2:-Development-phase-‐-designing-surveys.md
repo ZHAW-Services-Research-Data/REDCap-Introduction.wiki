@@ -675,6 +675,8 @@ The only difference being, that here results will be displayed as a series of an
 
 * Any number of sections can be added. You may want to divide the survey by topic, or simply divide more or less equally by question number, to divide longer surveys over multiple pages.
 
+* Note that, in order to have the sections be displayed on different pages, you will need to adjust the pagination option in the survey settings ([see also this section on survey settings](https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/wiki/Part-2:-Development-phase-%E2%80%90-designing-surveys#2517-enabling-a-survey-instrument-as-a-survey)).
+
 ### 2.5.2.15: Dynamic SQL query
 * SQL fields can be used to create relations between different REDCap projects, to create one-to-many or many-to one relations, that would not be possible within a single REDCap project.
 * Using such queries, we can use results stored in project A to look up results in project B, and store that search.
