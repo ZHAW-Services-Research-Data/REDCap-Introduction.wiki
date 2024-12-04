@@ -106,7 +106,9 @@
 
 # 7.6 External modules
 * In your project, go to External Modules in the sidebar under Applications
+
 [[https://github.com/ZHAW-Services-Research-Data/REDCap-Introduction/blob/main/Images/Part_7/Image_009.png]]
+
 * REDCap displays a list of all external modules that are currently enabled, which is empty by default.
 * Click on "manage" to see available modules
 * Enable the module that you want. The list of enabled modules will give you the possibility to configure each enabled module. Information on the specific configuration options is given in the description of the  external module.
